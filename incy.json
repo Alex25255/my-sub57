@@ -1,13 +1,9 @@
 [
   {
-    "burstObservatory": {
-      "pingConfig": {
-        "destination": "http://www.gstatic.com/generate_204",
-        "httpMethod": "HEAD",
-        "interval": "1m",
-        "sampling": 2,
-        "timeout": "5s"
-      },
+    "observatory": {
+      "enableConcurrency": true,
+      "probeInterval": "1m",
+      "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
         "🇳🇱 NL — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
@@ -1860,7 +1856,7 @@
             "🇷🇺 Белый интернет #14 | Все операторы"
           ],
           "strategy": {
-            "type": "random"
+            "type": "leastPing"
           },
           "fallbackTag": "block"
         }
