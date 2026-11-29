@@ -1839,7 +1839,8 @@
           "strategy": {
             "type": "random"
           },
-          "tag": "telegram-all-south-new"
+          "tag": "telegram-all-south-new",
+          "fallbackTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
         },
         {
           "tag": "auto-white-internet",
