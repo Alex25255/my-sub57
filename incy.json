@@ -1259,7 +1259,7 @@
           "vnext": [
             {
               "address": "146.158.69.87",
-              "port": 1505,
+              "port": 7505,
               "users": [
                 {
                   "encryption": "none",
@@ -1273,9 +1273,9 @@
           "network": "grpc",
           "security": "reality",
           "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "qq",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "serverName": "river-4-416.rtbcdn.ru",
+            "fingerprint": "safari",
+            "publicKey": "_lPFkUbgEHJxUUHbm-DYSpMu8ergKrKWsExRJTG3SGA",
             "shortId": "a5bd715862513387"
           },
           "grpcSettings": {
