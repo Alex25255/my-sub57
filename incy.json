@@ -832,7 +832,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-1-871.mirra.now",
+              "address": "renderer-stream-2-81.mirra.now",
               "port": 443,
               "users": [
                 {
@@ -848,16 +848,16 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
+            "serverName": "renderer-stream-2-81.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
             ]
           },
           "wsSettings": {
-            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
+            "path": "/api/v1/gpu-stream/socket",
             "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
+              "Host": "renderer-stream-2-81.mirra.now"
             }
           }
         },
