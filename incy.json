@@ -1362,7 +1362,7 @@
             "full:o207216.ingest.sentry.io",
             "full:o33249.ingest.sentry.io"
           ],
-          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
+          "outboundTag": "🇩🇪 Германия — VLESS Reality (общий RANDOM)"
         },
         {
           "type": "field",
@@ -1384,7 +1384,7 @@
             "full:notifications-pa.googleapis.com",
             "full:signaler-pa.googleapis.com"
           ],
-          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
+          "outboundTag": "🇩🇪 Германия — VLESS Reality (общий RANDOM)"
         },
         {
           "type": "field",
