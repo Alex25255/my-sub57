@@ -1362,7 +1362,7 @@
             "full:o207216.ingest.sentry.io",
             "full:o33249.ingest.sentry.io"
           ],
-          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
         },
         {
           "type": "field",
@@ -1384,7 +1384,7 @@
             "full:notifications-pa.googleapis.com",
             "full:signaler-pa.googleapis.com"
           ],
-          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
         },
         {
           "type": "field",
