@@ -1382,7 +1382,16 @@
             "full:oauth2.googleapis.com",
             "full:oauthaccountmanager.googleapis.com",
             "full:notifications-pa.googleapis.com",
-            "full:signaler-pa.googleapis.com"
+            "full:signaler-pa.googleapis.com",
+            "domain:alkalimakersuite-pa.clients6.google.com",
+            "domain:cloudcode-pa.googleapis.com",
+            "domain:aisandbox-pa.googleapis.com",
+            "domain:google.com",
+            "domain:googleapis.com",
+            "domain:gstatic.com",
+            "domain:googleusercontent.com",
+            "domain:firebaseapp.com",
+            "domain:firebaseio.com"
           ],
           "outboundTag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
         },
@@ -2069,7 +2078,7 @@
           "inboundTag": [
             "dns"
           ],
-          "balancerTag": "main-random"
+          "outboundTag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
         },
         {
           "type": "field",
