@@ -2964,6 +2964,42 @@
       {
         "protocol": "dns",
         "tag": "dns-out"
+      },
+      {
+        "protocol": "vmess",
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "renderer-stream-5-13.mirra.now",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v1/gpu-stream/socket",
+            "headers": {
+              "Host": "renderer-stream-5-13.mirra.now"
+            }
+          }
+        },
+        "settings": {
+          "vnext": [
+            {
+              "address": "renderer-stream-5-13.mirra.now",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "tag": "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
       }
     ],
     "remarks": "⚡️Авто Wi-Fi",
@@ -2982,11 +3018,10 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-youtube-test-4servers",
+          "tag": "youtube-random",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
-            "🇳🇱 Нидерланды новые",
+            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
             "🇳🇱 Премиум-конфиг (ранний доступ)"
           ],
           "strategy": {
@@ -3013,7 +3048,7 @@
             "domain:yt3.ggpht.com",
             "domain:yt.be"
           ],
-          "balancerTag": "service-youtube-test-4servers"
+          "balancerTag": "youtube-random"
         },
         {
           "type": "field",
