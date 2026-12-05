@@ -17,7 +17,8 @@
         "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
         "🇪🇪 Эстония — VLESS Reality (общий RANDOM)",
         "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
-        "🇲🇩 Молдова — VLESS Reality (общий RANDOM)"
+        "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
+        "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
       ]
     },
     "dns": {
@@ -1126,6 +1127,40 @@
         "tag": "🇲🇩 Молдова — VLESS Reality (общий RANDOM)"
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "159.194.198.49",
+              "port": 2083,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.samsung.com",
+            "fingerprint": "firefox",
+            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
+            "shortId": "a6376fab"
+          },
+          "tcpSettings": {
+            "header": {
+              "type": "none"
+            }
+          }
+        },
+        "tag": "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -1161,7 +1196,8 @@
             "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
             "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
             "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
-            "🇩🇪 Германия — VLESS Reality (общий RANDOM)"
+            "🇩🇪 Германия — VLESS Reality (общий RANDOM)",
+            "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
           ],
           "strategy": {
             "type": "random"
@@ -1182,7 +1218,8 @@
             "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
             "🇪🇪 Эстония — VLESS Reality (общий RANDOM)",
             "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
-            "🇲🇩 Молдова — VLESS Reality (общий RANDOM)"
+            "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
+            "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
           ],
           "strategy": {
             "type": "random"
