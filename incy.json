@@ -6,19 +6,33 @@
       "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
         "🇳🇱 NL — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+        "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+        "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
         "🇺🇸 US — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile)",
         "🇯🇵 JP — South Networks Pro (only Mobile)",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇩🇪 Германия — VLESS Reality (Instagram)",
-        "🇩🇪 Германия — VLESS Reality (общий RANDOM)",
-        "🇺🇸 США — VLESS Reality (общий RANDOM)",
-        "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
-        "🇪🇪 Эстония — VLESS Reality (общий RANDOM)",
-        "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
-        "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
-        "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
+        "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+        "🇷🇺 Белый интернет #1 | Все операторы",
+        "🇷🇺 Белый интернет #2 | Все операторы",
+        "🇷🇺 Белый интернет #3 | Все операторы",
+        "🇷🇺 Белый интернет #4 | Билайн / Теле2 / МТС",
+        "🇷🇺 Белый интернет #5 | Билайн / Теле2 / МТС",
+        "🇷🇺 Белый интернет #6 | Все операторы",
+        "🇷🇺 Белый интернет #8 | Все операторы",
+        "🇷🇺 Белый интернет #9 | Все операторы",
+        "🇷🇺 Белый интернет #10 | Все операторы",
+        "🇷🇺 Белый интернет #11 | Билайн / Теле2",
+        "🇷🇺 Белый интернет #12 | Все операторы",
+        "🇷🇺 Белый интернет #13 | Все операторы",
+        "🇷🇺 Белый интернет #14 | Все операторы",
+        "🇳🇱 Нидерланды новые",
+        "🇮🇹 Италия новые",
+        "🇲🇩 Молдова новые",
+        "🇩🇪 Германия новые",
+        "🇪🇪 Эстония новые",
+        "🇧🇬 Болгария новые",
+        "🇺🇸 США новые"
       ]
     },
     "dns": {
@@ -695,7 +709,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "2ff61516-31a0-4b00-98fc-813e35ced3ce",
+                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -711,27 +725,27 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-5-13.mirra.now",
+            "serverName": "renderer-stream-1-871.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
             ]
           },
           "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
+            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
             "headers": {
-              "Host": "renderer-stream-5-13.mirra.now"
+              "Host": "renderer-stream-1-871.mirra.now"
             }
           }
         },
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-5-13.mirra.now",
+              "address": "renderer-stream-1-871.mirra.now",
               "port": 443,
               "users": [
                 {
-                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
+                  "id": "b8a8d84a-56d0-4bd0-a8a5-b6d674216719",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -739,7 +753,43 @@
             }
           ]
         },
-        "tag": "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
+        "tag": "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]"
+      },
+      {
+        "protocol": "vmess",
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "renderer-stream-1-871.mirra.now",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
+            "headers": {
+              "Host": "renderer-stream-1-871.mirra.now"
+            }
+          }
+        },
+        "settings": {
+          "vnext": [
+            {
+              "address": "renderer-stream-1-871.mirra.now",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2ff61516-31a0-4b00-98fc-813e35ced3ce",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "tag": "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]"
       },
       {
         "protocol": "vmess",
@@ -786,7 +836,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "b8a8d84a-56d0-4bd0-a8a5-b6d674216719",
+                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -889,6 +939,559 @@
         "server_domains": []
       },
       {
+        "protocol": "vmess",
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "renderer-stream-5-13.mirra.now",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v1/gpu-stream/socket",
+            "headers": {
+              "Host": "renderer-stream-5-13.mirra.now"
+            }
+          }
+        },
+        "settings": {
+          "vnext": [
+            {
+              "address": "renderer-stream-5-13.mirra.now",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "tag": "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "168.113.253.110",
+              "port": 25565,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "drive2.ru",
+            "fingerprint": "chrome",
+            "publicKey": "mE1oxQTdqBQtG8wyUkrWmBHjb6HtQcUZxhE8sqGd4HM",
+            "shortId": "0123456789abcdef"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #1 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.243.234.95",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "168.113.254.27",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #3 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "87.242.102.131",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #4 | Билайн / Теле2 / МТС"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.14.246",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #5 | Билайн / Теле2 / МТС"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.14.136",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #6 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.15.163",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #8 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.14.149",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #9 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.243.232.109",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #10 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "146.158.69.87",
+              "port": 5555,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "adaptation.sfera.x5.ru",
+            "fingerprint": "qq",
+            "publicKey": "HybeJGPMRVhqlfRPZya4_RppqATVJN31Nzi0EoM1_S0",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #11 | Билайн / Теле2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "176.108.240.49",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #12 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "146.158.69.171",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #13 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "78.159.245.100",
+              "port": 1505,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #14 | Все операторы"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.150.36.114",
+              "port": 2083,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.samsung.com",
+            "fingerprint": "firefox",
+            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
+            "shortId": "a6376fab"
+          },
+          "tcpSettings": {
+            "header": {
+              "type": "none"
+            }
+          }
+        },
+        "tag": "🇳🇱 Нидерланды новые"
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      },
+      {
+        "protocol": "dns",
+        "tag": "dns-out"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.150.36.114",
+              "port": 7443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.samsung.com",
+            "fingerprint": "firefox",
+            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
+            "shortId": "a6376fab"
+          },
+          "tcpSettings": {
+            "header": {
+              "type": "none"
+            }
+          }
+        },
+        "tag": "🇮🇹 Италия новые"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "45.150.36.114",
+              "port": 9443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.samsung.com",
+            "fingerprint": "firefox",
+            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
+            "shortId": "a6376fab"
+          },
+          "tcpSettings": {
+            "header": {
+              "type": "none"
+            }
+          }
+        },
+        "tag": "🇲🇩 Молдова новые"
+      },
+      {
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -920,116 +1523,14 @@
             }
           }
         },
-        "tag": "🇩🇪 Германия — VLESS Reality (Instagram)"
+        "tag": "🇩🇪 Германия новые"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "159.194.198.49",
-              "port": 6443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇩🇪 Германия — VLESS Reality (общий RANDOM)"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 2053,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇧🇬 Болгария — VLESS Reality (общий RANDOM)"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
+              "address": "45.150.36.114",
               "port": 8443,
               "users": [
                 {
@@ -1056,15 +1557,15 @@
             }
           }
         },
-        "tag": "🇪🇪 Эстония — VLESS Reality (общий RANDOM)"
+        "tag": "🇪🇪 Эстония новые"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "159.194.198.49",
-              "port": 7443,
+              "address": "45.150.36.114",
+              "port": 443,
               "users": [
                 {
                   "id": "cb32c26d-de89-4d39-852f-697e106af541",
@@ -1090,15 +1591,15 @@
             }
           }
         },
-        "tag": "🇮🇹 Италия — VLESS Reality (общий RANDOM)"
+        "tag": "🇧🇬 Болгария новые"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "159.194.198.49",
-              "port": 9443,
+              "address": "45.150.36.114",
+              "port": 2053,
               "users": [
                 {
                   "id": "cb32c26d-de89-4d39-852f-697e106af541",
@@ -1124,105 +1625,238 @@
             }
           }
         },
-        "tag": "🇲🇩 Молдова — VLESS Reality (общий RANDOM)"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 2083,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      },
-      {
-        "protocol": "dns",
-        "tag": "dns-out"
+        "tag": "🇺🇸 США новые"
       }
     ],
     "remarks": "⚡️⚡️Авто обход LTE",
     "routing": {
       "balancers": [
         {
-          "tag": "instagram-random",
           "selector": [
             "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇩🇪 Германия — VLESS Reality (Instagram)"
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]"
           ],
           "strategy": {
             "type": "random"
           },
+          "tag": "auto-best",
           "fallbackTag": "block"
         },
         {
-          "tag": "youtube-random",
+          "tag": "service-fallback-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
-            "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
-            "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
-            "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
-            "🇩🇪 Германия — VLESS Reality (общий RANDOM)",
-            "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
-          ],
-          "strategy": {
-            "type": "random"
-          },
-          "fallbackTag": "block"
-        },
-        {
-          "tag": "main-random",
-          "selector": [
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇩🇪 Германия — VLESS Reality (общий RANDOM)",
-            "🇺🇸 США — VLESS Reality (общий RANDOM)",
-            "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
-            "🇪🇪 Эстония — VLESS Reality (общий RANDOM)",
-            "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
-            "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
-            "🇳🇱 Нидерланды — VLESS Reality (общий RANDOM)"
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
           ],
           "strategy": {
             "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-youtube-nl",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇳🇱 Нидерланды новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-instagram-ru",
+          "selector": [
+            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-zona-video-7-foreign",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "apple-push-white-internet",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          }
+        },
+        {
+          "tag": "service-ai-germany",
+          "selector": [
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇩🇪 Германия новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-spotify-kz-ee",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-tiktok-jp-it",
+          "selector": [
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇮🇹 Италия новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-twitch-us",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "service-supercell-us",
+          "selector": [
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇳🇱 Нидерланды новые",
+            "🇮🇹 Италия новые",
+            "🇲🇩 Молдова новые",
+            "🇩🇪 Германия новые",
+            "🇪🇪 Эстония новые",
+            "🇧🇬 Болгария новые",
+            "🇺🇸 США новые"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "tag": "telegram-all-south-new",
+          "fallbackTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "tag": "auto-white-internet",
+          "selector": [
+            "🇷🇺 Белый интернет #1 | Все операторы",
+            "🇷🇺 Белый интернет #2 | Все операторы",
+            "🇷🇺 Белый интернет #3 | Все операторы",
+            "🇷🇺 Белый интернет #4 | Билайн / Теле2 / МТС",
+            "🇷🇺 Белый интернет #5 | Билайн / Теле2 / МТС",
+            "🇷🇺 Белый интернет #6 | Все операторы",
+            "🇷🇺 Белый интернет #8 | Все операторы",
+            "🇷🇺 Белый интернет #9 | Все операторы",
+            "🇷🇺 Белый интернет #10 | Все операторы",
+            "🇷🇺 Белый интернет #11 | Билайн / Теле2",
+            "🇷🇺 Белый интернет #12 | Все операторы",
+            "🇷🇺 Белый интернет #13 | Все операторы",
+            "🇷🇺 Белый интернет #14 | Все операторы"
+          ],
+          "strategy": {
+            "type": "leastPing"
           },
           "fallbackTag": "block"
         }
@@ -1232,168 +1866,179 @@
         {
           "type": "field",
           "domain": [
-            "domain:instagram.com",
-            "domain:cdninstagram.com",
-            "domain:fbcdn.net",
-            "domain:fbsbx.com",
-            "domain:ig.me",
-            "full:graph.facebook.com",
-            "full:gateway.facebook.com",
-            "full:edge-mqtt.facebook.com",
-            "full:edge-mqtt-fallback.facebook.com",
-            "full:api.facebook.com"
+            "domain:telegram.org",
+            "domain:telegram.me",
+            "domain:telegram.dog",
+            "domain:t.me",
+            "domain:telegra.ph",
+            "domain:telesco.pe",
+            "domain:tdesktop.com",
+            "domain:telegram-cdn.org",
+            "domain:telegramusercontent.com",
+            "domain:tg.dev",
+            "domain:cdn-telegram.org",
+            "domain:comments.app",
+            "domain:contest.com",
+            "domain:fragment.com",
+            "domain:graph.org",
+            "domain:quiz.directory",
+            "domain:telega.one",
+            "domain:telegram.space",
+            "domain:ton.org",
+            "domain:tx.me",
+            "domain:usercontent.dev"
           ],
-          "balancerTag": "instagram-random"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:youtube.com",
-            "domain:youtu.be",
-            "domain:googlevideo.com",
-            "domain:ytimg.com",
-            "domain:youtubei.googleapis.com",
-            "domain:youtube-nocookie.com",
-            "domain:youtube.googleapis.com",
-            "domain:youtubeembeddedplayer.googleapis.com",
-            "domain:youtubeeducation.com",
-            "domain:youtubekids.com",
-            "domain:yt3.ggpht.com",
-            "domain:yt.be"
-          ],
-          "balancerTag": "youtube-random"
-        },
-        {
-          "type": "field",
           "network": "tcp,udp",
-          "port": "9339",
-          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:brawlstars.com",
-            "domain:brawlstarsgame.com",
-            "domain:hayday.com",
-            "domain:haydaygame.com",
-            "domain:supercell.com",
-            "domain:supercellid.com",
-            "domain:supercellgames.com",
-            "domain:supercellstore.com",
-            "domain:seeurlpcl.com",
-            "domain:supercellcreators.com",
-            "full:supercell.zendesk.com",
-            "full:api.quago.io"
-          ],
-          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
+          "balancerTag": "telegram-all-south-new"
         },
         {
           "type": "field",
           "ip": [
-            "13.210.25.233/32",
-            "13.212.170.102/32",
-            "13.212.171.212/32",
-            "15.161.130.86/32",
-            "15.254.1.17/32",
-            "162.62.33.45/32",
-            "162.62.33.70/32",
-            "162.62.34.10/32",
-            "18.141.176.65/32",
-            "18.156.137.147/32",
-            "18.231.148.103/32",
-            "3.1.80.68/32",
-            "3.25.190.152/32",
-            "3.82.147.36/32",
-            "34.220.160.16/32",
-            "35.154.64.7/32",
-            "35.72.32.125/32",
-            "52.13.150.128/32",
-            "52.13.42.120/32",
-            "52.50.131.212/32",
-            "54.207.168.84/32",
-            "54.248.64.192/32",
-            "54.162.14.14/32",
-            "54.226.68.190/32",
-            "54.145.229.230/32",
-            "54.221.185.85/32",
-            "44.202.230.228/32",
-            "3.230.8.66/32",
-            "18.213.71.20/32",
-            "34.227.156.134/32",
-            "35.169.231.249/32",
-            "44.208.81.58/32",
-            "52.201.176.96/32",
-            "52.207.19.128/32",
-            "54.146.10.102/32",
-            "65.9.46.74/32",
-            "65.9.46.109/32",
-            "65.9.46.111/32",
-            "65.9.46.114/32",
-            "65.9.62.6/32",
-            "65.9.62.16/32",
-            "65.9.62.47/32",
-            "65.9.62.123/32",
-            "98.95.203.207/32",
-            "216.198.53.11/32",
-            "216.198.54.11/32",
-            "18.239.18.128/32",
-            "18.239.18.110/32",
-            "18.239.18.71/32",
-            "18.239.18.72/32"
+            "91.108.56.0/22",
+            "91.108.4.0/22",
+            "91.108.8.0/22",
+            "91.108.16.0/22",
+            "91.108.12.0/22",
+            "149.154.160.0/20",
+            "91.105.192.0/23",
+            "91.108.20.0/22",
+            "185.76.151.0/24",
+            "2001:b28:f23d::/48",
+            "2001:b28:f23f::/48",
+            "2001:67c:4e8::/48",
+            "2001:b28:f23c::/48",
+            "2a0a:f280::/32",
+            "5.28.128.0/17",
+            "95.161.64.0/20",
+            "109.239.140.0/24",
+            "194.221.250.50/32"
           ],
-          "outboundTag": "🇺🇸 US — South Networks Pro (only Mobile)"
+          "network": "tcp,udp",
+          "balancerTag": "telegram-all-south-new"
         },
         {
           "type": "field",
           "domain": [
-            "domain:chatgpt.com",
-            "domain:openai.com",
-            "domain:oaistatic.com",
-            "domain:oaiusercontent.com",
-            "domain:oaistatsig.com",
-            "domain:openaimerge.com",
-            "domain:chatgpt.livekit.cloud",
-            "full:forwarder.workos.com",
-            "full:frontend-apps-multi-region.workos.com",
-            "full:cdn.workos.com",
-            "full:setup.workos.com",
-            "full:images.workoscdn.com",
-            "full:humb.apple.com",
-            "full:o207216.ingest.sentry.io",
-            "full:o33249.ingest.sentry.io"
+            "full:photos.googleapis.com",
+            "full:photosdata-pa.googleapis.com",
+            "domain:photos.google.com"
           ],
-          "outboundTag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
+          "balancerTag": "service-fallback-random-pool"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "151.101.131.6/32",
+            "17.253.198.9/32",
+            "17.248.150.5/32",
+            "17.250.81.26/32",
+            "17.250.81.18/32",
+            "17.248.150.9/32",
+            "17.248.150.3/32",
+            "17.253.37.202/32",
+            "17.253.29.141/32",
+            "17.253.37.205",
+            "17.253.29.151",
+            "17.253.37.195",
+            "17.253.29.153",
+            "17.253.37.210",
+            "17.253.39.146",
+            "17.253.39.195",
+            "17.253.39.197",
+            "17.253.39.138",
+            "17.253.39.131",
+            "95.161.252.16",
+            "23.12.156.7",
+            "151.101.3.6",
+            "151.101.67.6",
+            "151.101.195.6"
+          ],
+          "balancerTag": "service-fallback-random-pool"
         },
         {
           "type": "field",
           "domain": [
-            "domain:labs.google",
-            "domain:labs.google.com",
-            "domain:aistudio.google.com",
-            "domain:gemini.google.com",
-            "domain:clients6.google.com",
-            "domain:notebooklm.google",
-            "domain:notebook.google.com",
-            "domain:notebooklm.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:robinfrontend-pa.googleapis.com",
-            "domain:proactivebackend-pa.googleapis.com",
-            "domain:notebooklm-pa.googleapis.com",
-            "full:oauth2.googleapis.com",
-            "full:oauthaccountmanager.googleapis.com",
-            "full:notifications-pa.googleapis.com",
-            "full:signaler-pa.googleapis.com",
-            "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:cloudcode-pa.googleapis.com",
-            "domain:aisandbox-pa.googleapis.com",
-            "domain:google.com",
-            "domain:googleapis.com",
-            "domain:gstatic.com",
+            "domain:mzstatic.com",
+            "domain:cdn-apple.com",
+            "domain:itunes-apple.com",
+            "domain:apple.com.edgekey.net",
+            "domain:play.google.com",
+            "domain:android.clients.google.com",
+            "domain:play.googleapis.com",
+            "domain:play-fe.googleapis.com",
+            "domain:gvt1.com",
+            "domain:gvt2.com",
             "domain:googleusercontent.com",
-            "domain:firebaseapp.com",
-            "domain:firebaseio.com"
+            "full:dl.google.com",
+            "full:dl-ssl.google.com",
+            "domain:apple.com",
+            "domain:icloud.com",
+            "domain:icloud-content.com",
+            "domain:apple-dns.net",
+            "domain:apple-cloudkit.com",
+            "domain:me.com",
+            "domain:mac.com",
+            "domain:itunes.com"
           ],
-          "outboundTag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
+          "balancerTag": "service-fallback-random-pool"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:push.apple.com"
+          ],
+          "network": "tcp",
+          "balancerTag": "apple-push-white-internet"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "17.0.0.0/8",
+            "2620:149:a44::/48",
+            "2403:300:a42::/48",
+            "2403:300:a51::/48",
+            "2a01:b740:a42::/48"
+          ],
+          "port": "5223",
+          "network": "tcp",
+          "balancerTag": "apple-push-white-internet"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "17.0.0.0/8",
+            "2620:149:a44::/48",
+            "2403:300:a42::/48",
+            "2403:300:a51::/48"
+          ],
+          "balancerTag": "service-fallback-random-pool"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "full:w140.zona.plus"
+          ],
+          "balancerTag": "service-fallback-random-pool"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:vibio.tv",
+            "domain:cdnsqu.com",
+            "domain:werkecdn.me",
+            "domain:fotpro135alto.com",
+            "domain:sevstar933krop.com"
+          ],
+          "balancerTag": "service-zona-video-7-foreign"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "80.77.168.44",
+            "80.77.168.70",
+            "80.77.168.49"
+          ],
+          "balancerTag": "service-zona-video-7-foreign"
         },
         {
           "type": "field",
@@ -1492,6 +2137,13 @@
             "domain:ipapi.is",
             "domain:ipify.org",
             "domain:iplocate.io"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
           ],
           "outboundTag": "direct"
         },
@@ -2068,17 +2720,249 @@
         },
         {
           "type": "field",
-          "protocol": [
-            "bittorrent"
+          "network": "tcp,udp",
+          "port": "9339",
+          "balancerTag": "service-supercell-us"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:tiktok.com",
+            "domain:tiktokv.com",
+            "domain:tiktokcdn.com",
+            "domain:tiktokcdn-us.com",
+            "domain:tiktokcdn-eu.com",
+            "domain:tiktokv.us",
+            "domain:tiktokv.eu",
+            "domain:tiktokd.net",
+            "domain:tiktokd.org",
+            "domain:musical.ly",
+            "domain:muscdn.com",
+            "domain:byteoversea.com",
+            "domain:ibyteimg.com",
+            "domain:ibytedtos.com",
+            "domain:byteimg.com",
+            "domain:snssdk.com"
           ],
-          "outboundTag": "direct"
+          "balancerTag": "service-tiktok-jp-it"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:twitch.tv",
+            "domain:ttvnw.net",
+            "domain:jtvnw.net",
+            "domain:twitchcdn.net",
+            "domain:twitchsvc.net",
+            "domain:ext-twitch.tv",
+            "domain:live-video.net",
+            "domain:ttwstatic.com",
+            "domain:twitch-shadow.net",
+            "domain:twitchcdn-shadow.net",
+            "domain:twitch.a2z.com",
+            "domain:d2e2de1etea730.cloudfront.net",
+            "domain:dqrpb9wgowsf5.cloudfront.net",
+            "domain:ds0h3roq6wcgc.cloudfront.net",
+            "domain:d2nvs31859zcd8.cloudfront.net"
+          ],
+          "balancerTag": "service-twitch-us"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:chatgpt.com",
+            "domain:openai.com",
+            "domain:oaistatic.com",
+            "domain:oaiusercontent.com",
+            "domain:oaistatsig.com",
+            "domain:openaimerge.com",
+            "domain:chatgpt.livekit.cloud",
+            "full:forwarder.workos.com",
+            "full:frontend-apps-multi-region.workos.com",
+            "full:cdn.workos.com",
+            "full:setup.workos.com",
+            "full:images.workoscdn.com",
+            "full:humb.apple.com",
+            "full:o207216.ingest.sentry.io",
+            "full:o33249.ingest.sentry.io"
+          ],
+          "balancerTag": "service-ai-germany"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:brawlstars.com",
+            "domain:brawlstarsgame.com",
+            "domain:hayday.com",
+            "domain:haydaygame.com",
+            "domain:supercell.com",
+            "domain:supercellid.com",
+            "domain:supercellgames.com",
+            "domain:supercellstore.com",
+            "domain:seeurlpcl.com",
+            "domain:supercellcreators.com",
+            "full:supercell.zendesk.com",
+            "full:api.quago.io"
+          ],
+          "balancerTag": "service-supercell-us"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "13.210.25.233/32",
+            "13.212.170.102/32",
+            "13.212.171.212/32",
+            "15.161.130.86/32",
+            "15.254.1.17/32",
+            "162.62.33.45/32",
+            "162.62.33.70/32",
+            "162.62.34.10/32",
+            "18.141.176.65/32",
+            "18.156.137.147/32",
+            "18.231.148.103/32",
+            "3.1.80.68/32",
+            "3.25.190.152/32",
+            "3.82.147.36/32",
+            "34.220.160.16/32",
+            "35.154.64.7/32",
+            "35.72.32.125/32",
+            "52.13.150.128/32",
+            "52.13.42.120/32",
+            "52.50.131.212/32",
+            "54.207.168.84/32",
+            "54.248.64.192/32",
+            "54.162.14.14/32",
+            "54.226.68.190/32",
+            "54.145.229.230/32",
+            "54.221.185.85/32",
+            "44.202.230.228/32",
+            "3.230.8.66/32",
+            "18.213.71.20/32",
+            "34.227.156.134/32",
+            "35.169.231.249/32",
+            "44.208.81.58/32",
+            "52.201.176.96/32",
+            "52.207.19.128/32",
+            "54.146.10.102/32",
+            "65.9.46.74/32",
+            "65.9.46.109/32",
+            "65.9.46.111/32",
+            "65.9.46.114/32",
+            "65.9.62.6/32",
+            "65.9.62.16/32",
+            "65.9.62.47/32",
+            "65.9.62.123/32",
+            "98.95.203.207/32",
+            "216.198.53.11/32",
+            "216.198.54.11/32",
+            "18.239.18.128/32",
+            "18.239.18.110/32",
+            "18.239.18.71/32",
+            "18.239.18.72/32"
+          ],
+          "balancerTag": "service-supercell-us"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:spotify.com",
+            "domain:spotify.net",
+            "domain:spotifycdn.com",
+            "domain:spotifycdn.net",
+            "domain:scdn.co",
+            "domain:pscdn.co",
+            "domain:spoti.fi",
+            "domain:spotify.link",
+            "domain:spotify-everywhere.com",
+            "domain:byspotify.com",
+            "domain:tospotify.com",
+            "domain:spotilocal.com",
+            "full:audio-ak-spotify-com.akamaized.net",
+            "full:audio4-ak-spotify-com.akamaized.net",
+            "full:heads-ak-spotify-com.akamaized.net",
+            "full:heads4-ak-spotify-com.akamaized.net",
+            "full:spotify.com.edgesuite.net",
+            "full:spotify.map.fastly.net",
+            "full:spotify.map.fastlylb.net",
+            "full:video-akpcw-cdn-spotify-com.akamaized.net"
+          ],
+          "balancerTag": "service-spotify-kz-ee"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:youtube.com",
+            "domain:youtu.be",
+            "domain:googlevideo.com",
+            "domain:ytimg.com",
+            "domain:youtubei.googleapis.com",
+            "domain:youtube-nocookie.com",
+            "domain:youtube.googleapis.com",
+            "domain:youtubeembeddedplayer.googleapis.com",
+            "domain:youtubeeducation.com",
+            "domain:youtubekids.com",
+            "domain:yt3.ggpht.com",
+            "domain:yt.be",
+            "domain:pornhub.com",
+            "domain:pornhubpremium.com",
+            "domain:phncdn.com",
+            "domain:pornhub.org"
+          ],
+          "balancerTag": "service-youtube-nl"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:labs.google",
+            "domain:labs.google.com",
+            "domain:aistudio.google.com",
+            "domain:gemini.google.com",
+            "domain:clients6.google.com",
+            "domain:notebooklm.google",
+            "domain:notebook.google.com",
+            "domain:notebooklm.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:notebooklm-pa.googleapis.com",
+            "full:oauth2.googleapis.com",
+            "full:oauthaccountmanager.googleapis.com",
+            "full:notifications-pa.googleapis.com",
+            "full:signaler-pa.googleapis.com"
+          ],
+          "balancerTag": "service-ai-germany"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:instagram.com",
+            "domain:cdninstagram.com",
+            "domain:fbcdn.net",
+            "domain:fbsbx.com",
+            "domain:ig.me",
+            "full:graph.facebook.com",
+            "full:gateway.facebook.com",
+            "full:edge-mqtt.facebook.com",
+            "full:edge-mqtt-fallback.facebook.com",
+            "full:api.facebook.com"
+          ],
+          "balancerTag": "service-instagram-ru"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:xn--p1ai",
+            "domain:su"
+          ],
+          "balancerTag": "auto-best"
         },
         {
           "type": "field",
           "inboundTag": [
             "dns"
           ],
-          "outboundTag": "🇺🇸 США — VLESS Reality (общий RANDOM)"
+          "balancerTag": "auto-best"
         },
         {
           "type": "field",
@@ -2086,9 +2970,9 @@
           "outboundTag": "dns-out"
         },
         {
-          "type": "field",
+          "balancerTag": "auto-white-internet",
           "network": "tcp,udp",
-          "balancerTag": "main-random"
+          "type": "field"
         }
       ],
       "domainStrategy": "IPOnDemand"
@@ -3014,42 +3898,6 @@
       {
         "protocol": "dns",
         "tag": "dns-out"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-5-13.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-5-13.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-5-13.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
       }
     ],
     "remarks": "⚡️Авто Wi-Fi",
@@ -3068,10 +3916,11 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "youtube-random",
+          "tag": "service-youtube-test-4servers",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇳🇱 Нидерланды новые",
             "🇳🇱 Премиум-конфиг (ранний доступ)"
           ],
           "strategy": {
@@ -3098,7 +3947,7 @@
             "domain:yt3.ggpht.com",
             "domain:yt.be"
           ],
-          "balancerTag": "youtube-random"
+          "balancerTag": "service-youtube-test-4servers"
         },
         {
           "type": "field",
@@ -9538,23 +10387,23 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-2-81.mirra.now",
+            "serverName": "renderer-stream-1-871.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
             ]
           },
           "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
+            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
             "headers": {
-              "Host": "renderer-stream-2-81.mirra.now"
+              "Host": "renderer-stream-1-871.mirra.now"
             }
           }
         },
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-2-81.mirra.now",
+              "address": "renderer-stream-1-871.mirra.now",
               "port": 443,
               "users": [
                 {
