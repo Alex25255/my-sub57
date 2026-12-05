@@ -1157,7 +1157,11 @@
           "tag": "youtube-random",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
+            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇧🇬 Болгария — VLESS Reality (общий RANDOM)",
+            "🇮🇹 Италия — VLESS Reality (общий RANDOM)",
+            "🇲🇩 Молдова — VLESS Reality (общий RANDOM)",
+            "🇩🇪 Германия — VLESS Reality (общий RANDOM)"
           ],
           "strategy": {
             "type": "random"
