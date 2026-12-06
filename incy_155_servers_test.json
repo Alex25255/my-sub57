@@ -1587,6 +1587,31 @@
     "routing": {
       "balancers": [
         {
+          "tag": "instagram-ru-de2-kz",
+          "selector": [
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇩🇪 Германия",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
+          "tag": "youtube-ru-nl",
+          "selector": [
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        },
+        {
           "tag": "foreign-random-12",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
@@ -1656,6 +1681,21 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
+        {
+          "type": "field",
+          "domain": [
+            "domain:instagram.com",
+            "domain:cdninstagram.com",
+            "domain:instagram.net",
+            "domain:ig.me",
+            "domain:graph.instagram.com",
+            "domain:instagram.fcdn.net",
+            "domain:fbcdn.net",
+            "domain:fbsbx.com"
+          ],
+          "network": "tcp,udp",
+          "balancerTag": "instagram-ru-de2-kz"
+        },
         {
           "type": "field",
           "domain": [
@@ -2333,6 +2373,26 @@
             "255.255.255.255/32"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:youtube.com",
+            "domain:youtu.be",
+            "domain:googlevideo.com",
+            "domain:ytimg.com",
+            "domain:youtubei.googleapis.com",
+            "domain:youtube-nocookie.com",
+            "domain:youtube.googleapis.com",
+            "domain:youtubeembeddedplayer.googleapis.com",
+            "domain:youtubekids.com",
+            "domain:yt3.ggpht.com",
+            "domain:yt.be",
+            "full:yt3.googleusercontent.com",
+            "full:redirector.googlevideo.com"
+          ],
+          "network": "tcp,udp",
+          "balancerTag": "youtube-ru-nl"
         },
         {
           "type": "field",
