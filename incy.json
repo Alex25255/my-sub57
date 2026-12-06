@@ -6,13 +6,11 @@
       "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
         "🇳🇱 NL — South Networks Pro (only Mobile)",
-        "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-        "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
         "🇺🇸 US — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile)",
         "🇯🇵 JP — South Networks Pro (only Mobile)",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+        "🇷🇺 RU — South Networks Pro (only Mobile)",
         "🇷🇺 Белый интернет #1 | Все операторы",
         "🇷🇺 Белый интернет #2 | Все операторы",
         "🇷🇺 Белый интернет #3 | Все операторы",
@@ -26,13 +24,13 @@
         "🇷🇺 Белый интернет #12 | Все операторы",
         "🇷🇺 Белый интернет #13 | Все операторы",
         "🇷🇺 Белый интернет #14 | Все операторы",
-        "🇳🇱 Нидерланды новые",
-        "🇮🇹 Италия новые",
-        "🇲🇩 Молдова новые",
-        "🇩🇪 Германия новые",
-        "🇪🇪 Эстония новые",
-        "🇧🇬 Болгария новые",
-        "🇺🇸 США новые"
+        "🇳🇱 Нидерланды",
+        "🇮🇹 Италия",
+        "🇲🇩 Молдова",
+        "🇩🇪 Германия",
+        "🇪🇪 Эстония",
+        "🇧🇬 Болгария",
+        "🇺🇸 США"
       ]
     },
     "dns": {
@@ -709,7 +707,7 @@
               "port": 443,
               "users": [
                 {
-                  "id": "2ff61516-31a0-4b00-98fc-813e35ced3ce",
+                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -718,78 +716,6 @@
           ]
         },
         "tag": "🇳🇱 NL — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "b8a8d84a-56d0-4bd0-a8a5-b6d674216719",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2ff61516-31a0-4b00-98fc-813e35ced3ce",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]"
       },
       {
         "protocol": "vmess",
@@ -832,11 +758,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-1-871.mirra.now",
+              "address": "renderer-stream-2-81.mirra.now",
               "port": 443,
               "users": [
                 {
-                  "id": "b8a8d84a-56d0-4bd0-a8a5-b6d674216719",
+                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -848,16 +774,16 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
+            "serverName": "renderer-stream-2-81.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
             ]
           },
           "wsSettings": {
-            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
+            "path": "/api/v1/gpu-stream/socket",
             "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
+              "Host": "renderer-stream-2-81.mirra.now"
             }
           }
         },
@@ -972,7 +898,7 @@
             }
           ]
         },
-        "tag": "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY"
+        "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
       },
       {
         "protocol": "vless",
@@ -1382,7 +1308,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 2083,
               "users": [
                 {
@@ -1409,7 +1335,7 @@
             }
           }
         },
-        "tag": "🇳🇱 Нидерланды новые"
+        "tag": "🇳🇱 Нидерланды"
       },
       {
         "protocol": "freedom",
@@ -1428,7 +1354,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 7443,
               "users": [
                 {
@@ -1455,14 +1381,14 @@
             }
           }
         },
-        "tag": "🇮🇹 Италия новые"
+        "tag": "🇮🇹 Италия"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 9443,
               "users": [
                 {
@@ -1489,14 +1415,14 @@
             }
           }
         },
-        "tag": "🇲🇩 Молдова новые"
+        "tag": "🇲🇩 Молдова"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 6443,
               "users": [
                 {
@@ -1523,14 +1449,14 @@
             }
           }
         },
-        "tag": "🇩🇪 Германия новые"
+        "tag": "🇩🇪 Германия"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 8443,
               "users": [
                 {
@@ -1557,14 +1483,14 @@
             }
           }
         },
-        "tag": "🇪🇪 Эстония новые"
+        "tag": "🇪🇪 Эстония"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 443,
               "users": [
                 {
@@ -1591,14 +1517,14 @@
             }
           }
         },
-        "tag": "🇧🇬 Болгария новые"
+        "tag": "🇧🇬 Болгария"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 2053,
               "users": [
                 {
@@ -1625,7 +1551,7 @@
             }
           }
         },
-        "tag": "🇺🇸 США новые"
+        "tag": "🇺🇸 США"
       }
     ],
     "remarks": "⚡️⚡️Авто обход LTE",
@@ -1633,8 +1559,7 @@
       "balancers": [
         {
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]"
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -1646,19 +1571,18 @@
           "tag": "service-fallback-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -1669,9 +1593,12 @@
           "tag": "service-youtube-nl",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
-            "🇳🇱 Нидерланды новые"
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇳🇱 Нидерланды",
+            "🇩🇪 Германия",
+            "🇧🇬 Болгария",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова"
           ],
           "strategy": {
             "type": "random"
@@ -1681,7 +1608,7 @@
         {
           "tag": "service-instagram-ru",
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)"
           ],
@@ -1691,22 +1618,21 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-zona-video-7-foreign",
+          "tag": "service-zona-video-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -1714,32 +1640,32 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "apple-push-white-internet",
+          "tag": "service-apple-push-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
-          }
+          },
+          "fallbackTag": "block"
         },
         {
           "tag": "service-ai-germany",
           "selector": [
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇩🇪 Германия новые"
+            "🇩🇪 Германия"
           ],
           "strategy": {
             "type": "random"
@@ -1747,22 +1673,21 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-spotify-kz-ee",
+          "tag": "service-spotify-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -1770,33 +1695,21 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-tiktok-jp-it",
-          "selector": [
-            "🇯🇵 JP — South Networks Pro (only Mobile)",
-            "🇮🇹 Италия новые"
-          ],
-          "strategy": {
-            "type": "random"
-          },
-          "fallbackTag": "block"
-        },
-        {
-          "tag": "service-twitch-us",
+          "tag": "service-twitch-random-pool",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -1807,7 +1720,7 @@
           "tag": "service-supercell-us",
           "selector": [
             "🇺🇸 US — South Networks Pro (only Mobile)",
-            "🇺🇸 США новые"
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -1817,26 +1730,24 @@
         {
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇩🇪 DE — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile)]]",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile) · RU ONLY",
-            "🇳🇱 Нидерланды новые",
-            "🇮🇹 Италия новые",
-            "🇲🇩 Молдова новые",
-            "🇩🇪 Германия новые",
-            "🇪🇪 Эстония новые",
-            "🇧🇬 Болгария новые",
-            "🇺🇸 США новые"
+            "🇳🇱 Нидерланды",
+            "🇮🇹 Италия",
+            "🇲🇩 Молдова",
+            "🇩🇪 Германия",
+            "🇪🇪 Эстония",
+            "🇧🇬 Болгария",
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
           },
-          "tag": "telegram-all-south-new",
-          "fallbackTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+          "tag": "service-telegram-random-pool",
+          "fallbackTag": "block"
         },
         {
           "tag": "auto-white-internet",
@@ -1889,7 +1800,7 @@
             "domain:usercontent.dev"
           ],
           "network": "tcp,udp",
-          "balancerTag": "telegram-all-south-new"
+          "balancerTag": "service-telegram-random-pool"
         },
         {
           "type": "field",
@@ -1914,7 +1825,7 @@
             "194.221.250.50/32"
           ],
           "network": "tcp,udp",
-          "balancerTag": "telegram-all-south-new"
+          "balancerTag": "service-telegram-random-pool"
         },
         {
           "type": "field",
@@ -1988,7 +1899,7 @@
             "domain:push.apple.com"
           ],
           "network": "tcp",
-          "balancerTag": "apple-push-white-internet"
+          "balancerTag": "service-apple-push-random-pool"
         },
         {
           "type": "field",
@@ -2001,7 +1912,7 @@
           ],
           "port": "5223",
           "network": "tcp",
-          "balancerTag": "apple-push-white-internet"
+          "balancerTag": "service-apple-push-random-pool"
         },
         {
           "type": "field",
@@ -2029,7 +1940,7 @@
             "domain:fotpro135alto.com",
             "domain:sevstar933krop.com"
           ],
-          "balancerTag": "service-zona-video-7-foreign"
+          "balancerTag": "service-zona-video-random-pool"
         },
         {
           "type": "field",
@@ -2038,7 +1949,7 @@
             "80.77.168.70",
             "80.77.168.49"
           ],
-          "balancerTag": "service-zona-video-7-foreign"
+          "balancerTag": "service-zona-video-random-pool"
         },
         {
           "type": "field",
@@ -2744,7 +2655,7 @@
             "domain:byteimg.com",
             "domain:snssdk.com"
           ],
-          "balancerTag": "service-tiktok-jp-it"
+          "balancerTag": "service-fallback-random-pool"
         },
         {
           "type": "field",
@@ -2765,7 +2676,7 @@
             "domain:ds0h3roq6wcgc.cloudfront.net",
             "domain:d2nvs31859zcd8.cloudfront.net"
           ],
-          "balancerTag": "service-twitch-us"
+          "balancerTag": "service-twitch-random-pool"
         },
         {
           "type": "field",
@@ -2886,7 +2797,7 @@
             "full:spotify.map.fastlylb.net",
             "full:video-akpcw-cdn-spotify-com.akamaized.net"
           ],
-          "balancerTag": "service-spotify-kz-ee"
+          "balancerTag": "service-spotify-random-pool"
         },
         {
           "type": "field",
@@ -3858,7 +3769,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.150.36.114",
+              "address": "159.194.198.49",
               "port": 2083,
               "users": [
                 {
@@ -3885,7 +3796,7 @@
             }
           }
         },
-        "tag": "🇳🇱 Нидерланды новые"
+        "tag": "🇳🇱 Нидерланды"
       },
       {
         "protocol": "freedom",
@@ -3920,7 +3831,7 @@
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
             "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
-            "🇳🇱 Нидерланды новые",
+            "🇳🇱 Нидерланды",
             "🇳🇱 Премиум-конфиг (ранний доступ)"
           ],
           "strategy": {
@@ -11313,11 +11224,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-1-871.mirra.now",
+              "address": "renderer-stream-2-81.mirra.now",
               "port": 443,
               "users": [
                 {
-                  "id": "b8a8d84a-56d0-4bd0-a8a5-b6d674216719",
+                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -11329,20 +11240,20 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
+            "serverName": "renderer-stream-2-81.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
             ]
           },
           "wsSettings": {
-            "path": "/api/v1/gpu-stream/o36ecpsebyjq/socket",
+            "path": "/api/v1/gpu-stream/socket",
             "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
+              "Host": "renderer-stream-2-81.mirra.now"
             }
           }
         },
-        "tag": "main",
+        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)",
         "server_domains": [],
         "admin_display_name": "🇩🇪 Обход LTE 2",
         "remark": "🇩🇪 Обход LTE 2",
