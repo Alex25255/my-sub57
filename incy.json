@@ -1213,28 +1213,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "146.158.69.87",
-              "port": 4545,
+              "address": "46.243.235.10",
+              "port": 1505,
               "users": [
                 {
                   "encryption": "none",
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "flow": "xtls-rprx-vision"
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
           "security": "reality",
           "realitySettings": {
-            "serverName": "cdn11.white-dns.cloud",
-            "fingerprint": "chrome",
-            "publicKey": "fa8fgVBqDjYdQncXtu69fxX840VQ4VJvIOVv6jDIET0",
-            "shortId": "7d52443468ffcf36"
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387"
           },
-          "tcpSettings": {}
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
         },
         "tag": "🇷🇺 Белый интернет #11 | Билайн / Теле2"
       },
