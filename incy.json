@@ -1214,28 +1214,27 @@
           "vnext": [
             {
               "address": "146.158.69.87",
-              "port": 5555,
+              "port": 4545,
               "users": [
                 {
                   "encryption": "none",
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "adaptation.sfera.x5.ru",
-            "fingerprint": "qq",
-            "publicKey": "HybeJGPMRVhqlfRPZya4_RppqATVJN31Nzi0EoM1_S0",
-            "shortId": "a5bd715862513387"
+            "serverName": "cdn11.white-dns.cloud",
+            "fingerprint": "chrome",
+            "publicKey": "fa8fgVBqDjYdQncXtu69fxX840VQ4VJvIOVv6jDIET0",
+            "shortId": "7d52443468ffcf36"
           },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
+          "tcpSettings": {}
         },
         "tag": "🇷🇺 Белый интернет #11 | Билайн / Теле2"
       },
