@@ -23,14 +23,7 @@
         "🇷🇺 Белый интернет #11 | Билайн / Теле2",
         "🇷🇺 Белый интернет #12 | Все операторы",
         "🇷🇺 Белый интернет #13 | Все операторы",
-        "🇷🇺 Белый интернет #14 | Все операторы",
-        "🇳🇱 Нидерланды",
-        "🇮🇹 Италия",
-        "🇲🇩 Молдова",
-        "🇩🇪 Германия",
-        "🇪🇪 Эстония",
-        "🇧🇬 Болгария",
-        "🇺🇸 США"
+        "🇷🇺 Белый интернет #14 | Все операторы"
       ]
     },
     "dns": {
@@ -1333,40 +1326,6 @@
         "tag": "🇷🇺 Белый интернет #14 | Все операторы"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 2083,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇳🇱 Нидерланды"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -1445,40 +1404,6 @@
           }
         },
         "tag": "🇲🇩 Молдова"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 6443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇩🇪 Германия"
       },
       {
         "protocol": "vless",
@@ -1591,20 +1516,7 @@
           "selector": [
             "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇩🇪 Германия",
             "🇰🇿 KZ — South Networks Pro (only Mobile)"
-          ],
-          "strategy": {
-            "type": "random"
-          },
-          "fallbackTag": "block"
-        },
-        {
-          "tag": "youtube-ru-nl",
-          "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇳🇱 Нидерланды"
           ],
           "strategy": {
             "type": "random"
@@ -2369,26 +2281,6 @@
         },
         {
           "type": "field",
-          "domain": [
-            "domain:youtube.com",
-            "domain:youtu.be",
-            "domain:googlevideo.com",
-            "domain:ytimg.com",
-            "domain:youtubei.googleapis.com",
-            "domain:youtube-nocookie.com",
-            "domain:youtube.googleapis.com",
-            "domain:youtubeembeddedplayer.googleapis.com",
-            "domain:youtubekids.com",
-            "domain:yt3.ggpht.com",
-            "domain:yt.be",
-            "full:yt3.googleusercontent.com",
-            "full:redirector.googlevideo.com"
-          ],
-          "network": "tcp,udp",
-          "balancerTag": "youtube-ru-nl"
-        },
-        {
-          "type": "field",
           "port": "53",
           "outboundTag": "dns-out"
         },
@@ -2418,7 +2310,7 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️⚡️Авто обход LTE"
+    "admin_display_name": "⚡️ Авто LTE ТЕСТ"
   },
   {
     "burstObservatory": {
@@ -5980,7 +5872,7 @@
       "domainStrategy": "AsIs",
       "balancers": []
     },
-    "admin_display_name": "🇳🇱 Обход LTE"
+    "admin_display_name": "🇩🇪 Обход LTE"
   },
   {
     "remarks": "🇩🇪 Обход LTE 2",
@@ -7577,7 +7469,7 @@
     },
     "admin_scoped_direct_domains": [],
     "admin_scoped_dns_enabled": true,
-    "admin_display_name": "🇳🇱 Обход LTE 2"
+    "admin_display_name": "🇩🇪 Обход LTE 2"
   },
   {
     "inbounds": [
@@ -9145,7 +9037,7 @@
       "domainStrategy": "AsIs",
       "balancers": []
     },
-    "admin_display_name": "🇺🇸 Обход LTE"
+    "admin_display_name": "🇳🇱 Обход LTE"
   },
   {
     "inbounds": [
@@ -10713,7 +10605,7 @@
       "domainStrategy": "AsIs",
       "balancers": []
     },
-    "admin_display_name": "🇩🇪 Обход LTE"
+    "admin_display_name": "🇺🇸 Обход LTE"
   },
   {
     "remarks": "🇳🇱 Обход LTE 2",
@@ -12286,7 +12178,7 @@
     },
     "admin_scoped_direct_domains": [],
     "admin_scoped_dns_enabled": true,
-    "admin_display_name": "🇩🇪 Обход LTE 2"
+    "admin_display_name": "🇳🇱 Обход LTE 2"
   },
   {
     "inbounds": [
@@ -13850,6 +13742,7 @@
       ],
       "domainStrategy": "AsIs",
       "balancers": []
-    }
+    },
+    "admin_display_name": "🇷🇺 Обход РЕЗЕРВ LTE"
   }
 ]
