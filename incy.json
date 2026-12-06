@@ -1508,7 +1508,7 @@
         "tag": "🇺🇸 США"
       }
     ],
-    "remarks": "⚡️ Авто LTE (2.0)",
+    "remarks": "⚡️ Авто LTE 2.0",
     "routing": {
       "balancers": [
         {
@@ -2310,7 +2310,7 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️ Авто LTE (2.0)"
+    "admin_display_name": "⚡️ Авто LTE 2.0"
   },
   {
     "burstObservatory": {
