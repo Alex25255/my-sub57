@@ -1625,8 +1625,7 @@
             "🇩🇪 Германия",
             "🇪🇪 Эстония",
             "🇧🇬 Болгария",
-            "🇺🇸 США",
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
+            "🇺🇸 США"
           ],
           "strategy": {
             "type": "random"
@@ -2396,6 +2395,11 @@
         },
         {
           "type": "field",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
           "domain": [
             "domain:ru",
             "domain:xn--p1ai",
@@ -2403,11 +2407,6 @@
           ],
           "network": "tcp,udp",
           "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
-          "port": "53",
-          "outboundTag": "dns-out"
         },
         {
           "type": "field",
