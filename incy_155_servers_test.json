@@ -1557,7 +1557,7 @@
             "🇷🇺 Белый интернет #14 | Все операторы"
           ],
           "strategy": {
-            "type": "random"
+            "type": "leastPing"
           },
           "fallbackTag": "block"
         },
