@@ -2,7 +2,7 @@
   {
     "observatory": {
       "enableConcurrency": true,
-      "probeInterval": "1m",
+      "probeInterval": "5m",
       "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
         "🇳🇱 NL — South Networks Pro (only Mobile)",
@@ -1508,7 +1508,7 @@
         "tag": "🇺🇸 США"
       }
     ],
-    "remarks": "⚡️ Авто LTE (обновлен)",
+    "remarks": "⚡️ Авто LTE (2.0)",
     "routing": {
       "balancers": [
         {
@@ -2310,7 +2310,7 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️ Авто LTE (обновлен)"
+    "admin_display_name": "⚡️ Авто LTE (2.0)"
   },
   {
     "burstObservatory": {
