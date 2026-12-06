@@ -1659,6 +1659,18 @@
         {
           "type": "field",
           "domain": [
+            "domain:gemini.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:aistudio.google.com",
+            "domain:makersuite.google.com",
+            "domain:bard.google.com"
+          ],
+          "network": "tcp,udp",
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "domain": [
             "full:shopping.t-bank-app.ru",
             "full:lifestyle.t-bank-app.ru",
             "full:hotels-growth-feed.t-bank-app.ru",
