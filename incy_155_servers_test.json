@@ -1612,13 +1612,14 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "foreign-random-5",
+          "tag": "foreign-random-6",
           "selector": [
             "🇳🇱 NL — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "🇯🇵 JP — South Networks Pro (only Mobile)",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -2404,7 +2405,7 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "balancerTag": "foreign-random-12"
+          "balancerTag": "foreign-random-6"
         }
       ],
       "domainStrategy": "IPOnDemand"
