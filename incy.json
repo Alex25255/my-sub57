@@ -8,7 +8,7 @@
         "🇳🇱 NL — South Networks Pro (only Mobile)",
         "🇺🇸 US — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "🇯🇵 JP — South Networks Pro (only Mobile)",
+        "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
         "🇷🇺 RU — South Networks Pro (only Mobile)",
         "🇷🇺 Белый интернет #1 | Все операторы",
@@ -813,41 +813,46 @@
         "server_domains": []
       },
       {
-        "protocol": "vmess",
+        "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-1-871.mirra.now",
+              "address": "cdn.m5services.ws",
               "port": 443,
               "users": [
                 {
-                  "id": "9ea0c421-05a9-4546-979f-c35a95ada72e",
-                  "alterId": 0,
-                  "security": "auto"
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
+          "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
+            "serverName": "cdn.m5services.ws",
             "fingerprint": "firefox",
             "alpn": [
-              "h2"
+              "h2",
+              "http/1.1"
             ]
           },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pduucpia/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/nl/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
             }
           }
         },
-        "tag": "🇯🇵 JP — South Networks Pro (only Mobile)",
-        "server_domains": []
+        "tag": "Нидерланды 🇳🇱"
       },
       {
         "protocol": "vmess",
@@ -1529,7 +1534,7 @@
             "🇳🇱 NL — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇯🇵 JP — South Networks Pro (only Mobile)",
+            "Нидерланды 🇳🇱",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
             "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
