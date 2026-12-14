@@ -10,8 +10,7 @@
         "🇩🇪 DE — South Networks Pro (only Mobile)",
         "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile)",
-        "🇷🇺 Белый интернет #2 | Все операторы"
+        "🇷🇺 RU — South Networks Pro (only Mobile)"
       ]
     },
     "dns": {
@@ -916,38 +915,6 @@
         "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.234.95",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "qq",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        },
-        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -983,8 +950,7 @@
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "Нидерланды 🇳🇱",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇷🇺 Белый интернет #2 | Все операторы"
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -1004,80 +970,6 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "1.1.1.1",
-            "8.8.8.8"
-          ],
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:aistudio.google.com",
-            "domain:ai.google.dev",
-            "domain:makersuite.google.com",
-            "full:alkalimakersuite-pa.clients6.google.com",
-            "domain:gemini.google",
-            "domain:gemini.gstatic.com",
-            "domain:bard.google.com",
-            "domain:ai.studio",
-            "domain:generativeai.google",
-            "full:geminiweb-pa.clients.google.com",
-            "full:geminiweb-pa.clients6.google.com",
-            "full:alkalicore-pa.clients6.google.com",
-            "full:webchannel-alkalimakersuite-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.clients.google.com",
-            "full:appsgenaiserver-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.googleapis.com",
-            "full:geller-pa.googleapis.com",
-            "full:proactivebackend-pa.googleapis.com",
-            "full:robinfrontend-pa.googleapis.com",
-            "full:aisandbox-pa.googleapis.com",
-            "full:assistantfrontend-pa.googleapis.com",
-            "full:assistant-s3-pa.googleapis.com",
-            "full:speechs3proto2-pa.googleapis.com",
-            "full:searchnotifications-pa.googleapis.com",
-            "full:notifications-pa.googleapis.com",
-            "full:lamssettings-pa.googleapis.com",
-            "full:taskassist-pa.googleapis.com",
-            "full:firebaseinstallations.googleapis.com",
-            "full:gemini-pa.googleapis.com",
-            "full:bard-pa.googleapis.com",
-            "full:assistant-pa.googleapis.com",
-            "full:jnn-pa.googleapis.com",
-            "full:waa-pa.clients6.google.com",
-            "full:ogads-pa.clients6.google.com",
-            "full:ogs.google.com",
-            "full:optimizationguide-pa.googleapis.com",
-            "full:accounts.google.com",
-            "full:oauth2.googleapis.com",
-            "full:accounts.googleapis.com",
-            "full:apis.google.com",
-            "full:www.googleapis.com",
-            "domain:labs.google",
-            "domain:labs.google.com",
-            "domain:clients6.google.com",
-            "domain:notebooklm.google",
-            "domain:notebook.google.com",
-            "domain:notebooklm.google.com",
-            "domain:aicode.googleapis.com",
-            "domain:cloudaicompanion.googleapis.com",
-            "domain:cloudcode-pa.googleapis.com",
-            "domain:daily-cloudcode-pa.googleapis.com",
-            "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:robinfrontend-pa.googleapis.com",
-            "domain:proactivebackend-pa.googleapis.com",
-            "domain:notebooklm-pa.googleapis.com",
-            "domain:geminiweb-pa.clients6.google.com",
-            "domain:signaler-pa.clients6.google.com"
-          ],
-          "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
         {
           "type": "field",
           "domain": [
@@ -1845,8 +1737,7 @@
       "subjectSelector": [
         "🇳🇱 Премиум-конфиг (ранний доступ)",
         "🇩🇪 💫 умная локация германия бывш",
-        "💫 Премиум-конфиг1",
-        "🇷🇺 Белый интернет #2 | Все операторы"
+        "💫 Премиум-конфиг1"
       ]
     },
     "dns": {
@@ -2743,38 +2634,6 @@
         "tag": "🇳🇱 Нидерланды"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.234.95",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "qq",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        },
-        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -2818,80 +2677,6 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "1.1.1.1",
-            "8.8.8.8"
-          ],
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:aistudio.google.com",
-            "domain:ai.google.dev",
-            "domain:makersuite.google.com",
-            "full:alkalimakersuite-pa.clients6.google.com",
-            "domain:gemini.google",
-            "domain:gemini.gstatic.com",
-            "domain:bard.google.com",
-            "domain:ai.studio",
-            "domain:generativeai.google",
-            "full:geminiweb-pa.clients.google.com",
-            "full:geminiweb-pa.clients6.google.com",
-            "full:alkalicore-pa.clients6.google.com",
-            "full:webchannel-alkalimakersuite-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.clients.google.com",
-            "full:appsgenaiserver-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.googleapis.com",
-            "full:geller-pa.googleapis.com",
-            "full:proactivebackend-pa.googleapis.com",
-            "full:robinfrontend-pa.googleapis.com",
-            "full:aisandbox-pa.googleapis.com",
-            "full:assistantfrontend-pa.googleapis.com",
-            "full:assistant-s3-pa.googleapis.com",
-            "full:speechs3proto2-pa.googleapis.com",
-            "full:searchnotifications-pa.googleapis.com",
-            "full:notifications-pa.googleapis.com",
-            "full:lamssettings-pa.googleapis.com",
-            "full:taskassist-pa.googleapis.com",
-            "full:firebaseinstallations.googleapis.com",
-            "full:gemini-pa.googleapis.com",
-            "full:bard-pa.googleapis.com",
-            "full:assistant-pa.googleapis.com",
-            "full:jnn-pa.googleapis.com",
-            "full:waa-pa.clients6.google.com",
-            "full:ogads-pa.clients6.google.com",
-            "full:ogs.google.com",
-            "full:optimizationguide-pa.googleapis.com",
-            "full:accounts.google.com",
-            "full:oauth2.googleapis.com",
-            "full:accounts.googleapis.com",
-            "full:apis.google.com",
-            "full:www.googleapis.com",
-            "domain:labs.google",
-            "domain:labs.google.com",
-            "domain:clients6.google.com",
-            "domain:notebooklm.google",
-            "domain:notebook.google.com",
-            "domain:notebooklm.google.com",
-            "domain:aicode.googleapis.com",
-            "domain:cloudaicompanion.googleapis.com",
-            "domain:cloudcode-pa.googleapis.com",
-            "domain:daily-cloudcode-pa.googleapis.com",
-            "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:robinfrontend-pa.googleapis.com",
-            "domain:proactivebackend-pa.googleapis.com",
-            "domain:notebooklm-pa.googleapis.com",
-            "domain:geminiweb-pa.clients6.google.com",
-            "domain:signaler-pa.clients6.google.com"
-          ],
-          "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
         {
           "type": "field",
           "domain": [
@@ -3892,6 +3677,16 @@
             "domain:api.plus.kinopoisk.ru"
           ],
           "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ],
+          "port": "443",
+          "network": "tcp",
+          "balancerTag": "auto-best"
         },
         {
           "type": "field",
