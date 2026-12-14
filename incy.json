@@ -1784,7 +1784,8 @@
       "subjectSelector": [
         "🇳🇱 Премиум-конфиг (ранний доступ)",
         "🇩🇪 💫 умная локация германия бывш",
-        "💫 Премиум-конфиг1"
+        "💫 Премиум-конфиг1",
+        "🇷🇺 Белый интернет #2 | Все операторы"
       ]
     },
     "dns": {
@@ -2681,6 +2682,38 @@
         "tag": "🇳🇱 Нидерланды"
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.243.234.95",
+              "port": 1505,
+              "users": [
+                {
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "iv.kommersant.ru",
+            "fingerprint": "qq",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387",
+            "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        },
+        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -2724,6 +2757,19 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
+        {
+          "type": "field",
+          "domain": [
+            "domain:gemini.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:aistudio.google.com",
+            "domain:ai.google.dev",
+            "domain:makersuite.google.com",
+            "full:alkalimakersuite-pa.clients6.google.com"
+          ],
+          "network": "tcp,udp",
+          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
+        },
         {
           "type": "field",
           "domain": [
