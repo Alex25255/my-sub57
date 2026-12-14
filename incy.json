@@ -1042,6 +1042,14 @@
         },
         {
           "type": "field",
+          "ip": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ],
+          "balancerTag": "foreign-random-6"
+        },
+        {
+          "type": "field",
           "domain": [
             "domain:gemini.google.com",
             "domain:generativelanguage.googleapis.com",
@@ -1085,7 +1093,23 @@
             "full:oauth2.googleapis.com",
             "full:accounts.googleapis.com",
             "full:apis.google.com",
-            "full:www.googleapis.com"
+            "full:www.googleapis.com",
+            "domain:labs.google",
+            "domain:labs.google.com",
+            "domain:clients6.google.com",
+            "domain:notebooklm.google",
+            "domain:notebook.google.com",
+            "domain:notebooklm.google.com",
+            "domain:aicode.googleapis.com",
+            "domain:cloudaicompanion.googleapis.com",
+            "domain:cloudcode-pa.googleapis.com",
+            "domain:daily-cloudcode-pa.googleapis.com",
+            "domain:alkalimakersuite-pa.clients6.google.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:notebooklm-pa.googleapis.com",
+            "domain:geminiweb-pa.clients6.google.com",
+            "domain:signaler-pa.clients6.google.com"
           ],
           "network": "tcp,udp",
           "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
@@ -2796,6 +2820,14 @@
       "rules": [
         {
           "type": "field",
+          "ip": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ],
+          "balancerTag": "auto-best"
+        },
+        {
+          "type": "field",
           "domain": [
             "domain:gemini.google.com",
             "domain:generativelanguage.googleapis.com",
@@ -2839,7 +2871,23 @@
             "full:oauth2.googleapis.com",
             "full:accounts.googleapis.com",
             "full:apis.google.com",
-            "full:www.googleapis.com"
+            "full:www.googleapis.com",
+            "domain:labs.google",
+            "domain:labs.google.com",
+            "domain:clients6.google.com",
+            "domain:notebooklm.google",
+            "domain:notebook.google.com",
+            "domain:notebooklm.google.com",
+            "domain:aicode.googleapis.com",
+            "domain:cloudaicompanion.googleapis.com",
+            "domain:cloudcode-pa.googleapis.com",
+            "domain:daily-cloudcode-pa.googleapis.com",
+            "domain:alkalimakersuite-pa.clients6.google.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:notebooklm-pa.googleapis.com",
+            "domain:geminiweb-pa.clients6.google.com",
+            "domain:signaler-pa.clients6.google.com"
           ],
           "network": "tcp,udp",
           "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
@@ -3844,16 +3892,6 @@
             "domain:api.plus.kinopoisk.ru"
           ],
           "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "1.1.1.1",
-            "8.8.8.8"
-          ],
-          "port": "443",
-          "network": "tcp",
-          "balancerTag": "auto-best"
         },
         {
           "type": "field",
