@@ -5,11 +5,6 @@
       "probeInterval": "5m",
       "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
-        "🇳🇱 NL — South Networks Pro (only Mobile)",
-        "🇺🇸 US — South Networks Pro (only Mobile)",
-        "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "Нидерланды 🇳🇱",
-        "🇰🇿 KZ — South Networks Pro (only Mobile)",
         "🇷🇺 RU — South Networks Pro (only Mobile)"
       ]
     },
@@ -695,43 +690,7 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-3-45.mirra.now",
+            "serverName": "renderer-stream-5-13.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
               "h2"
@@ -740,18 +699,18 @@
           "wsSettings": {
             "path": "/api/v1/gpu-stream/socket",
             "headers": {
-              "Host": "renderer-stream-3-45.mirra.now"
+              "Host": "renderer-stream-5-13.mirra.now"
             }
           }
         },
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-3-45.mirra.now",
+              "address": "renderer-stream-5-13.mirra.now",
               "port": 443,
               "users": [
                 {
-                  "id": "d8e507c7-b5b8-4987-8cc9-4cffc3c4250e",
+                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
                   "alterId": 0,
                   "security": "auto"
                 }
@@ -759,7 +718,7 @@
             }
           ]
         },
-        "tag": "🇺🇸 US — South Networks Pro (only Mobile)"
+        "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
       },
       {
         "protocol": "vmess",
@@ -795,123 +754,7 @@
             }
           }
         },
-        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdn.m5services.ws",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "cdn.m5services.ws",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "xhttpSettings": {
-            "host": "cdn.m5services.ws",
-            "path": "/collect/v2/e/nl/",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingHeader": "X-Cache",
-              "xPaddingKey": "_dc",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader"
-            }
-          }
-        },
-        "tag": "Нидерланды 🇳🇱"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "538fd150-0d72-4006-bac1-c586709b5788",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/phrucpqa/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "tag": "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-5-13.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-5-13.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-5-13.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
+        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)"
       },
       {
         "protocol": "freedom",
@@ -926,85 +769,22 @@
         "tag": "dns-out"
       }
     ],
-    "remarks": "⚡️ Авто LTE 2.0",
+    "remarks": "⚡️ Авто LTE 3.0",
     "routing": {
       "balancers": [
         {
-          "tag": "instagram-ru-de2-kz",
-          "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)"
-          ],
-          "strategy": {
-            "type": "random"
-          },
-          "fallbackTag": "block"
-        },
-        {
           "tag": "foreign-random-6",
           "selector": [
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇺🇸 US — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "Нидерланды 🇳🇱",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)",
             "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
-          },
-          "fallbackTag": "block"
-        },
-        {
-          "tag": "ru-only",
-          "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
-          ],
-          "strategy": {
-            "type": "leastPing"
           },
           "fallbackTag": "block"
         }
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "domain": [
-            "domain:push.apple.com"
-          ],
-          "network": "tcp",
-          "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "17.0.0.0/8",
-            "2620:149:a44::/48",
-            "2403:300:a42::/48",
-            "2403:300:a51::/48",
-            "2a01:b740:a42::/48"
-          ],
-          "port": "5223",
-          "network": "tcp",
-          "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:instagram.com",
-            "domain:cdninstagram.com",
-            "domain:instagram.net",
-            "domain:ig.me",
-            "domain:graph.instagram.com",
-            "domain:instagram.fcdn.net",
-            "domain:fbcdn.net",
-            "domain:fbsbx.com"
-          ],
-          "network": "tcp,udp",
-          "balancerTag": "instagram-ru-de2-kz"
-        },
         {
           "type": "field",
           "domain": [
@@ -1651,6 +1431,93 @@
           "type": "field",
           "port": "53",
           "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:chat.com",
+            "domain:chatgpt.com",
+            "domain:openai.com",
+            "domain:oaistatic.com",
+            "domain:oaiusercontent.com",
+            "domain:oaistatsig.com",
+            "domain:openaimerge.com",
+            "domain:searchgpt.com",
+            "domain:chatgpt.livekit.cloud",
+            "domain:host.livekit.cloud",
+            "domain:turn.livekit.cloud",
+            "full:openaiapi-site.azureedge.net",
+            "full:openaiassets.blob.core.windows.net",
+            "full:openaicom.imgix.net",
+            "full:production-openaicom-storage.azureedge.net",
+            "full:openaicomproductionae4b.blob.core.windows.net",
+            "full:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+            "full:challenges.cloudflare.com",
+            "full:cdn.workos.com",
+            "full:forwarder.workos.com",
+            "full:frontend-apps-multi-region.workos.com",
+            "full:images.workoscdn.com",
+            "full:setup.workos.com",
+            "full:workos.imgix.net",
+            "full:js.stripe.com",
+            "full:humb.apple.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:gemini.google.com",
+            "domain:gemini.google",
+            "domain:gemini.gstatic.com",
+            "domain:bard.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:geller-pa.googleapis.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "full:geminiweb-pa.clients.google.com",
+            "full:geminiweb-pa.clients6.google.com",
+            "full:appsgenaiserver-pa.clients.google.com",
+            "full:appsgenaiserver-pa.clients6.google.com",
+            "full:appsgenaiserver-pa.googleapis.com",
+            "full:accounts.google.com",
+            "full:oauth2.googleapis.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:boombeach.com",
+            "domain:brawlstars.com",
+            "domain:brawlstarsgame.com",
+            "domain:clash.com",
+            "domain:clashmini.com",
+            "domain:clashofclans.com",
+            "domain:clashroyale.com",
+            "domain:clashroyaleapp.com",
+            "domain:hayday.com",
+            "domain:haydaygame.com",
+            "domain:mo.co",
+            "domain:seeurlpcl.com",
+            "domain:squadbusters.com",
+            "domain:supercell.com",
+            "domain:supercell.net",
+            "domain:supercellcreators.com",
+            "domain:supercellgames.com",
+            "domain:supercellid.com",
+            "domain:supercellstore.com",
+            "domain:supr.cl",
+            "full:supercell.helpshift.com",
+            "full:supercell.zendesk.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "port": "9339",
+          "network": "tcp,udp",
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
         },
         {
           "type": "field",
