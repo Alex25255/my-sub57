@@ -721,6 +721,42 @@
         "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
       },
       {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "renderer-stream-2-81.mirra.now",
+              "port": 443,
+              "users": [
+                {
+                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "renderer-stream-2-81.mirra.now",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v1/gpu-stream/socket",
+            "headers": {
+              "Host": "renderer-stream-2-81.mirra.now"
+            }
+          }
+        },
+        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -1395,6 +1431,93 @@
           "type": "field",
           "port": "53",
           "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:chat.com",
+            "domain:chatgpt.com",
+            "domain:openai.com",
+            "domain:oaistatic.com",
+            "domain:oaiusercontent.com",
+            "domain:oaistatsig.com",
+            "domain:openaimerge.com",
+            "domain:searchgpt.com",
+            "domain:chatgpt.livekit.cloud",
+            "domain:host.livekit.cloud",
+            "domain:turn.livekit.cloud",
+            "full:openaiapi-site.azureedge.net",
+            "full:openaiassets.blob.core.windows.net",
+            "full:openaicom.imgix.net",
+            "full:production-openaicom-storage.azureedge.net",
+            "full:openaicomproductionae4b.blob.core.windows.net",
+            "full:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+            "full:challenges.cloudflare.com",
+            "full:cdn.workos.com",
+            "full:forwarder.workos.com",
+            "full:frontend-apps-multi-region.workos.com",
+            "full:images.workoscdn.com",
+            "full:setup.workos.com",
+            "full:workos.imgix.net",
+            "full:js.stripe.com",
+            "full:humb.apple.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:gemini.google.com",
+            "domain:gemini.google",
+            "domain:gemini.gstatic.com",
+            "domain:bard.google.com",
+            "domain:generativelanguage.googleapis.com",
+            "domain:geller-pa.googleapis.com",
+            "domain:proactivebackend-pa.googleapis.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "full:geminiweb-pa.clients.google.com",
+            "full:geminiweb-pa.clients6.google.com",
+            "full:appsgenaiserver-pa.clients.google.com",
+            "full:appsgenaiserver-pa.clients6.google.com",
+            "full:appsgenaiserver-pa.googleapis.com",
+            "full:accounts.google.com",
+            "full:oauth2.googleapis.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:boombeach.com",
+            "domain:brawlstars.com",
+            "domain:brawlstarsgame.com",
+            "domain:clash.com",
+            "domain:clashmini.com",
+            "domain:clashofclans.com",
+            "domain:clashroyale.com",
+            "domain:clashroyaleapp.com",
+            "domain:hayday.com",
+            "domain:haydaygame.com",
+            "domain:mo.co",
+            "domain:seeurlpcl.com",
+            "domain:squadbusters.com",
+            "domain:supercell.com",
+            "domain:supercell.net",
+            "domain:supercellcreators.com",
+            "domain:supercellgames.com",
+            "domain:supercellid.com",
+            "domain:supercellstore.com",
+            "domain:supr.cl",
+            "full:supercell.helpshift.com",
+            "full:supercell.zendesk.com"
+          ],
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
+        },
+        {
+          "type": "field",
+          "port": "9339",
+          "network": "tcp,udp",
+          "outboundTag": "🇩🇪 DE — South Networks Pro (only Mobile)"
         },
         {
           "type": "field",
