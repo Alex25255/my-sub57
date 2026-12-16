@@ -5,13 +5,7 @@
       "probeInterval": "5m",
       "probeURL": "http://cp.cloudflare.com/generate_204",
       "subjectSelector": [
-        "🇳🇱 NL — South Networks Pro (only Mobile)",
-        "🇺🇸 US — South Networks Pro (only Mobile)",
-        "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "Нидерланды 🇳🇱",
-        "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile)",
-        "🇷🇺 Белый интернет #2 | Все операторы"
+        "🇷🇺 RU — South Networks Pro (only Mobile)"
       ]
     },
     "dns": {
@@ -292,7 +286,6 @@
             "domain:mycdn.me",
             "domain:mykp.ru",
             "domain:mymts.ru",
-            "domain:myspar.ru",
             "domain:nalog.ru",
             "domain:naydex.net",
             "domain:netschool.website",
@@ -697,194 +690,6 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-3-45.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-3-45.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-3-45.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d8e507c7-b5b8-4987-8cc9-4cffc3c4250e",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇺🇸 US — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-2-81.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-2-81.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-2-81.mirra.now"
-            }
-          }
-        },
-        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdn.m5services.ws",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "cdn.m5services.ws",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "xhttpSettings": {
-            "host": "cdn.m5services.ws",
-            "path": "/collect/v2/e/nl/",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingHeader": "X-Cache",
-              "xPaddingKey": "_dc",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader"
-            }
-          }
-        },
-        "tag": "Нидерланды 🇳🇱"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "538fd150-0d72-4006-bac1-c586709b5788",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/phrucpqa/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "tag": "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
             "serverName": "renderer-stream-5-13.mirra.now",
             "fingerprint": "firefox",
             "alpn": [
@@ -916,38 +721,6 @@
         "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.234.95",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "qq",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        },
-        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -966,9 +739,7 @@
         {
           "tag": "instagram-ru-de2-kz",
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -978,13 +749,7 @@
         {
           "tag": "foreign-random-6",
           "selector": [
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇺🇸 US — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "Нидерланды 🇳🇱",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇷🇺 Белый интернет #2 | Все операторы"
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -1043,74 +808,6 @@
         {
           "type": "field",
           "domain": [
-            "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:aistudio.google.com",
-            "domain:ai.google.dev",
-            "domain:makersuite.google.com",
-            "full:alkalimakersuite-pa.clients6.google.com",
-            "domain:gemini.google",
-            "domain:gemini.gstatic.com",
-            "domain:bard.google.com",
-            "domain:ai.studio",
-            "domain:generativeai.google",
-            "full:geminiweb-pa.clients.google.com",
-            "full:geminiweb-pa.clients6.google.com",
-            "full:alkalicore-pa.clients6.google.com",
-            "full:webchannel-alkalimakersuite-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.clients.google.com",
-            "full:appsgenaiserver-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.googleapis.com",
-            "full:geller-pa.googleapis.com",
-            "full:proactivebackend-pa.googleapis.com",
-            "full:robinfrontend-pa.googleapis.com",
-            "full:aisandbox-pa.googleapis.com",
-            "full:assistantfrontend-pa.googleapis.com",
-            "full:assistant-s3-pa.googleapis.com",
-            "full:speechs3proto2-pa.googleapis.com",
-            "full:searchnotifications-pa.googleapis.com",
-            "full:notifications-pa.googleapis.com",
-            "full:lamssettings-pa.googleapis.com",
-            "full:taskassist-pa.googleapis.com",
-            "full:firebaseinstallations.googleapis.com",
-            "full:gemini-pa.googleapis.com",
-            "full:bard-pa.googleapis.com",
-            "full:assistant-pa.googleapis.com",
-            "full:jnn-pa.googleapis.com",
-            "full:waa-pa.clients6.google.com",
-            "full:ogads-pa.clients6.google.com",
-            "full:ogs.google.com",
-            "full:optimizationguide-pa.googleapis.com",
-            "full:accounts.google.com",
-            "full:oauth2.googleapis.com",
-            "full:accounts.googleapis.com",
-            "full:apis.google.com",
-            "full:www.googleapis.com"
-          ],
-          "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:youtube.com",
-            "domain:youtu.be",
-            "domain:googlevideo.com",
-            "domain:ytimg.com",
-            "domain:youtubei.googleapis.com",
-            "domain:youtube-nocookie.com",
-            "domain:youtube.googleapis.com",
-            "domain:youtubeembeddedplayer.googleapis.com",
-            "domain:youtubeeducation.com",
-            "domain:youtubekids.com",
-            "domain:yt3.ggpht.com",
-            "domain:yt.be"
-          ],
-          "balancerTag": "foreign-random-6"
-        },
-        {
-          "type": "field",
-          "domain": [
             "full:shopping.t-bank-app.ru",
             "full:lifestyle.t-bank-app.ru",
             "full:hotels-growth-feed.t-bank-app.ru",
@@ -1146,34 +843,6 @@
         {
           "type": "field",
           "ip": [
-            "176.101.88.3",
-            "176.101.88.4",
-            "176.101.88.28",
-            "176.101.88.68",
-            "176.101.88.92",
-            "176.101.88.81",
-            "176.101.88.74",
-            "176.101.88.93",
-            "176.101.88.83"
-          ],
-          "port": "443",
-          "network": "udp",
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp",
-          "port": "443",
-          "outboundTag": "direct",
-          "ip": [
-            "178.130.128.21",
-            "178.130.128.26",
-            "193.17.93.194"
-          ]
-        },
-        {
-          "type": "field",
-          "ip": [
             "77.88.8.8",
             "77.88.8.1",
             "10.0.0.0/8",
@@ -1205,13 +874,6 @@
             "domain:ipapi.is",
             "domain:ipify.org",
             "domain:iplocate.io"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
           ],
           "outboundTag": "direct"
         },
@@ -1383,7 +1045,6 @@
             "domain:my.ufanet.ru",
             "domain:mybook.ru",
             "domain:mycdn.me",
-            "domain:myspar.ru",
             "domain:nordwindairlines.ru",
             "domain:ntv.ru",
             "domain:ok.ru",
@@ -1793,14 +1454,6 @@
         },
         {
           "type": "field",
-          "ip": [
-            "geoip:ru"
-          ],
-          "network": "tcp,udp",
-          "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
           "network": "tcp,udp",
           "balancerTag": "foreign-random-6"
         }
@@ -1821,8 +1474,7 @@
       "subjectSelector": [
         "🇳🇱 Премиум-конфиг (ранний доступ)",
         "🇩🇪 💫 умная локация германия бывш",
-        "💫 Премиум-конфиг1",
-        "🇷🇺 Белый интернет #2 | Все операторы"
+        "💫 Премиум-конфиг1"
       ]
     },
     "dns": {
@@ -2719,38 +2371,6 @@
         "tag": "🇳🇱 Нидерланды"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.234.95",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "qq",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        },
-        "tag": "🇷🇺 Белый интернет #2 | Все операторы"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -2794,56 +2414,6 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "domain": [
-            "domain:gemini.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:aistudio.google.com",
-            "domain:ai.google.dev",
-            "domain:makersuite.google.com",
-            "full:alkalimakersuite-pa.clients6.google.com",
-            "domain:gemini.google",
-            "domain:gemini.gstatic.com",
-            "domain:bard.google.com",
-            "domain:ai.studio",
-            "domain:generativeai.google",
-            "full:geminiweb-pa.clients.google.com",
-            "full:geminiweb-pa.clients6.google.com",
-            "full:alkalicore-pa.clients6.google.com",
-            "full:webchannel-alkalimakersuite-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.clients.google.com",
-            "full:appsgenaiserver-pa.clients6.google.com",
-            "full:appsgenaiserver-pa.googleapis.com",
-            "full:geller-pa.googleapis.com",
-            "full:proactivebackend-pa.googleapis.com",
-            "full:robinfrontend-pa.googleapis.com",
-            "full:aisandbox-pa.googleapis.com",
-            "full:assistantfrontend-pa.googleapis.com",
-            "full:assistant-s3-pa.googleapis.com",
-            "full:speechs3proto2-pa.googleapis.com",
-            "full:searchnotifications-pa.googleapis.com",
-            "full:notifications-pa.googleapis.com",
-            "full:lamssettings-pa.googleapis.com",
-            "full:taskassist-pa.googleapis.com",
-            "full:firebaseinstallations.googleapis.com",
-            "full:gemini-pa.googleapis.com",
-            "full:bard-pa.googleapis.com",
-            "full:assistant-pa.googleapis.com",
-            "full:jnn-pa.googleapis.com",
-            "full:waa-pa.clients6.google.com",
-            "full:ogads-pa.clients6.google.com",
-            "full:ogs.google.com",
-            "full:optimizationguide-pa.googleapis.com",
-            "full:accounts.google.com",
-            "full:oauth2.googleapis.com",
-            "full:accounts.googleapis.com",
-            "full:apis.google.com",
-            "full:www.googleapis.com"
-          ],
-          "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Белый интернет #2 | Все операторы"
-        },
         {
           "type": "field",
           "domain": [
