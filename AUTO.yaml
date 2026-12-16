@@ -733,19 +733,9 @@
         "tag": "dns-out"
       }
     ],
-    "remarks": "⚡️ Авто LTE 2.0",
+    "remarks": "⚡️ Авто LTE 3.0",
     "routing": {
       "balancers": [
-        {
-          "tag": "instagram-ru-de2-kz",
-          "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
-          ],
-          "strategy": {
-            "type": "random"
-          },
-          "fallbackTag": "block"
-        },
         {
           "tag": "foreign-random-6",
           "selector": [
@@ -755,56 +745,10 @@
             "type": "random"
           },
           "fallbackTag": "block"
-        },
-        {
-          "tag": "ru-only",
-          "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "fallbackTag": "block"
         }
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "domain": [
-            "domain:push.apple.com"
-          ],
-          "network": "tcp",
-          "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "17.0.0.0/8",
-            "2620:149:a44::/48",
-            "2403:300:a42::/48",
-            "2403:300:a51::/48",
-            "2a01:b740:a42::/48"
-          ],
-          "port": "5223",
-          "network": "tcp",
-          "balancerTag": "ru-only"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:instagram.com",
-            "domain:cdninstagram.com",
-            "domain:instagram.net",
-            "domain:ig.me",
-            "domain:graph.instagram.com",
-            "domain:instagram.fcdn.net",
-            "domain:fbcdn.net",
-            "domain:fbsbx.com"
-          ],
-          "network": "tcp,udp",
-          "balancerTag": "instagram-ru-de2-kz"
-        },
         {
           "type": "field",
           "domain": [
