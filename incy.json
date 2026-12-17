@@ -8,6 +8,7 @@
         "🇳🇱 NL — South Networks Pro (only Mobile)",
         "🇺🇸 US — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile)",
+        "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
         "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
         "🇷🇺 RU — South Networks Pro (only Mobile)"
@@ -799,6 +800,43 @@
         "server_domains": []
       },
       {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "renderer-stream-2-82.mirra.now",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9ea0c421-05a9-4546-979f-c35a95ada72e",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "renderer-stream-2-82.mirra.now",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v1/gpu-stream/socket",
+            "headers": {
+              "Host": "renderer-stream-2-82.mirra.now"
+            }
+          }
+        },
+        "tag": "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
+        "server_domains": []
+      },
+      {
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -934,6 +972,7 @@
           "selector": [
             "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)"
           ],
           "strategy": {
@@ -947,6 +986,7 @@
             "🇳🇱 NL — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
             "Нидерланды 🇳🇱",
             "🇰🇿 KZ — South Networks Pro (only Mobile)"
           ],
