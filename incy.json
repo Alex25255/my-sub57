@@ -948,8 +948,7 @@
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
             "Нидерланды 🇳🇱",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
+            "🇰🇿 KZ — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -1651,6 +1650,15 @@
           "type": "field",
           "port": "53",
           "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:xn--p1ai"
+          ],
+          "balancerTag": "ru-only"
         },
         {
           "type": "field",
