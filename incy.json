@@ -11,7 +11,11 @@
         "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
         "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile)"
+        "🇷🇺 RU — South Networks Pro (only Mobile)",
+        "🇷🇺 Белый интернет #6 | Все операторы",
+        "🇷🇺 Белый интернет #9 | Все операторы",
+        "🇷🇺 Белый интернет #10 | Все операторы",
+        "🇷🇺 Белый интернет #13 | Все операторы"
       ]
     },
     "dns": {
@@ -962,6 +966,134 @@
       {
         "protocol": "dns",
         "tag": "dns-out"
+      },
+      {
+        "tag": "🇷🇺 Белый интернет #6 | Все операторы",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.14.136",
+              "port": 1505,
+              "users": [
+                {
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "serverName": "iv.kommersant.ru",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387",
+            "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        }
+      },
+      {
+        "tag": "🇷🇺 Белый интернет #9 | Все операторы",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "37.18.14.149",
+              "port": 1505,
+              "users": [
+                {
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "serverName": "iv.kommersant.ru",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387",
+            "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        }
+      },
+      {
+        "tag": "🇷🇺 Белый интернет #10 | Все операторы",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.243.232.109",
+              "port": 1505,
+              "users": [
+                {
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "serverName": "iv.kommersant.ru",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387",
+            "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        }
+      },
+      {
+        "tag": "🇷🇺 Белый интернет #13 | Все операторы",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "78.159.250.169",
+              "port": 1505,
+              "users": [
+                {
+                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "serverName": "iv.kommersant.ru",
+            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
+            "shortId": "a5bd715862513387",
+            "spiderX": "/"
+          },
+          "grpcSettings": {
+            "serviceName": "grpc"
+          }
+        }
       }
     ],
     "remarks": "⚡️ Авто LTE 2.0",
@@ -998,7 +1130,11 @@
         {
           "tag": "ru-only",
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇷🇺 Белый интернет #6 | Все операторы",
+            "🇷🇺 Белый интернет #9 | Все операторы",
+            "🇷🇺 Белый интернет #10 | Все операторы",
+            "🇷🇺 Белый интернет #13 | Все операторы"
           ],
           "strategy": {
             "type": "leastPing"
