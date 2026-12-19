@@ -8,14 +8,9 @@
         "🇳🇱 NL — South Networks Pro (only Mobile)",
         "🇺🇸 US — South Networks Pro (only Mobile)",
         "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
         "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile)",
-        "🇷🇺 Белый интернет #6 | Все операторы",
-        "🇷🇺 Белый интернет #9 | Все операторы",
-        "🇷🇺 Белый интернет #10 | Все операторы",
-        "🇷🇺 Белый интернет #13 | Все операторы"
+        "🇷🇺 RU — South Networks Pro (only Mobile)"
       ]
     },
     "dns": {
@@ -804,43 +799,6 @@
         "server_domains": []
       },
       {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-2-82.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "9ea0c421-05a9-4546-979f-c35a95ada72e",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-2-82.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-2-82.mirra.now"
-            }
-          }
-        },
-        "tag": "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -966,134 +924,6 @@
       {
         "protocol": "dns",
         "tag": "dns-out"
-      },
-      {
-        "tag": "🇷🇺 Белый интернет #6 | Все операторы",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "37.18.14.136",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "serverName": "iv.kommersant.ru",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        }
-      },
-      {
-        "tag": "🇷🇺 Белый интернет #9 | Все операторы",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "37.18.14.149",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "serverName": "iv.kommersant.ru",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        }
-      },
-      {
-        "tag": "🇷🇺 Белый интернет #10 | Все операторы",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.232.109",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "serverName": "iv.kommersant.ru",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        }
-      },
-      {
-        "tag": "🇷🇺 Белый интернет #13 | Все операторы",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "78.159.250.169",
-              "port": 1505,
-              "users": [
-                {
-                  "id": "dea8e42d-8f7a-4210-bda6-d3883336d929",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "serverName": "iv.kommersant.ru",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387",
-            "spiderX": "/"
-          },
-          "grpcSettings": {
-            "serviceName": "grpc"
-          }
-        }
       }
     ],
     "remarks": "⚡️ Авто LTE 2.0",
@@ -1104,7 +934,6 @@
           "selector": [
             "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
             "🇰🇿 KZ — South Networks Pro (only Mobile)"
           ],
           "strategy": {
@@ -1118,9 +947,9 @@
             "🇳🇱 NL — South Networks Pro (only Mobile)",
             "🇺🇸 US — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇩🇪 DE 2 — South Networks Pro (only Mobile)",
             "Нидерланды 🇳🇱",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "random"
@@ -1130,11 +959,7 @@
         {
           "tag": "ru-only",
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇷🇺 Белый интернет #6 | Все операторы",
-            "🇷🇺 Белый интернет #9 | Все операторы",
-            "🇷🇺 Белый интернет #10 | Все операторы",
-            "🇷🇺 Белый интернет #13 | Все операторы"
+            "🇷🇺 RU — South Networks Pro (only Mobile)"
           ],
           "strategy": {
             "type": "leastPing"
@@ -1144,28 +969,6 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "domain": [
-            "domain:chatgpt.com",
-            "domain:openai.com",
-            "domain:oaistatic.com",
-            "domain:oaiusercontent.com",
-            "domain:chat.com",
-            "domain:gemini.google.com",
-            "domain:aistudio.google.com",
-            "domain:generativelanguage.googleapis.com",
-            "domain:ai.google.dev",
-            "domain:bard.google.com",
-            "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:gemini.google",
-            "domain:deepmind.google",
-            "domain:geller-pa.googleapis.com",
-            "domain:proactivebackend-pa.googleapis.com"
-          ],
-          "network": "tcp,udp",
-          "outboundTag": "Нидерланды 🇳🇱"
-        },
         {
           "type": "field",
           "domain": [
@@ -1848,15 +1651,6 @@
           "type": "field",
           "port": "53",
           "outboundTag": "dns-out"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ru",
-            "domain:ru",
-            "domain:xn--p1ai"
-          ],
-          "balancerTag": "ru-only"
         },
         {
           "type": "field",
