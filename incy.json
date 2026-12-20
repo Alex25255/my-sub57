@@ -990,6 +990,22 @@
             "type": "leastPing"
           },
           "fallbackTag": "block"
+        },
+        {
+          "tag": "apple-push-leastping",
+          "selector": [
+            "🇳🇱 NL — South Networks Pro (only Mobile)",
+            "🇺🇸 US — South Networks Pro (only Mobile)",
+            "🇩🇪 DE — South Networks Pro (only Mobile)",
+            "Нидерланды 🇳🇱",
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇷🇺 Белый интернет #5 | Hysteria2"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "fallbackTag": "block"
         }
       ],
       "domainMatcher": "hybrid",
@@ -1000,7 +1016,7 @@
             "domain:push.apple.com"
           ],
           "network": "tcp",
-          "balancerTag": "ru-only"
+          "balancerTag": "apple-push-leastping"
         },
         {
           "type": "field",
@@ -1013,7 +1029,7 @@
           ],
           "port": "5223",
           "network": "tcp",
-          "balancerTag": "ru-only"
+          "balancerTag": "apple-push-leastping"
         },
         {
           "type": "field",
