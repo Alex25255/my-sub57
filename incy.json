@@ -950,7 +950,7 @@
         "tag": "dns-out"
       }
     ],
-    "remarks": "⚡️ Авто LTE 2.0",
+    "remarks": "⚡️ Авто LTE 3.0",
     "routing": {
       "balancers": [
         {
@@ -1724,7 +1724,12 @@
             "domain:deepmind.com",
             "domain:ai.google.dev",
             "domain:alkalimakersuite-pa.clients6.google.com",
-            "domain:alkalimakersuite-pa.googleapis.com"
+            "domain:alkalimakersuite-pa.googleapis.com",
+            "domain:robinfrontend-pa.googleapis.com",
+            "domain:signaler-pa.googleapis.com",
+            "domain:oauthaccountmanager.googleapis.com",
+            "domain:oauth2.googleapis.com",
+            "domain:notifications-pa.googleapis.com"
           ],
           "network": "tcp,udp",
           "outboundTag": "🇷🇺 Белый интернет #5 | Hysteria2"
@@ -1748,7 +1753,7 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️ Авто LTE 2.0"
+    "admin_display_name": "⚡️ Авто LTE 3.0"
   },
   {
     "burstObservatory": {
