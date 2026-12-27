@@ -11,7 +11,8 @@
         "Нидерланды 🇳🇱",
         "🇰🇿 KZ — South Networks Pro (only Mobile)",
         "🇷🇺 RU — South Networks Pro (only Mobile)",
-        "🇷🇺 Белый интернет #5 | Hysteria2"
+        "🇷🇺 Белый интернет #5 | Hysteria2",
+        "🇷🇺 Кастомизируемый белый интернет"
       ]
     },
     "dns": {
@@ -938,6 +939,53 @@
         }
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "78.159.246.125",
+              "port": 19232,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "afb21d5c-f9ea-400c-86d1-4525a430f3f2",
+                  "seed": "97bb513e6f6dc164"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "random",
+            "publicKey": "7sQ5dDzMXeyhMcBTFPAjerof2Mh0itAulyVZnfZCNiI",
+            "serverName": "magic.nodes.stealthsurf.io",
+            "shortId": "41459ef5",
+            "spiderX": "/"
+          },
+          "security": "reality",
+          "sockopt": {
+            "tcpFastOpen": false,
+            "tcpKeepAliveIdle": 30,
+            "tcpKeepAliveInterval": 15,
+            "tcpMptcp": false
+          },
+          "xhttpSettings": {
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "64-128",
+                "maxConcurrency": "8-12"
+              },
+              "xPaddingBytes": "333-1777"
+            },
+            "mode": "auto",
+            "path": "/"
+          }
+        },
+        "tag": "🇷🇺 Кастомизируемый белый интернет"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -974,7 +1022,8 @@
             "Нидерланды 🇳🇱",
             "🇰🇿 KZ — South Networks Pro (only Mobile)",
             "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇷🇺 Белый интернет #5 | Hysteria2"
+            "🇷🇺 Белый интернет #5 | Hysteria2",
+            "🇷🇺 Кастомизируемый белый интернет"
           ],
           "strategy": {
             "type": "random"
@@ -984,7 +1033,8 @@
         {
           "tag": "ru-only",
           "selector": [
-            "🇷🇺 RU — South Networks Pro (only Mobile)"
+            "🇷🇺 RU — South Networks Pro (only Mobile)",
+            "🇷🇺 Кастомизируемый белый интернет"
           ],
           "strategy": {
             "type": "leastPing"
