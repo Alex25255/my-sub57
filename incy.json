@@ -1006,7 +1006,8 @@
           "selector": [
             "🇷🇺 RU — South Networks Pro (only Mobile)",
             "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)"
+            "🇰🇿 KZ — South Networks Pro (only Mobile)",
+            "🇷🇺 Кастомизируемый белый интернет"
           ],
           "strategy": {
             "type": "random"
@@ -1060,14 +1061,6 @@
       ],
       "domainMatcher": "hybrid",
       "rules": [
-        {
-          "type": "field",
-          "domain": [
-            "domain:push.apple.com"
-          ],
-          "network": "tcp",
-          "balancerTag": "apple-push-leastping"
-        },
         {
           "type": "field",
           "ip": [
@@ -2891,8 +2884,7 @@
             "domain:mac.com",
             "domain:cdn-apple.com",
             "domain:mzstatic.com",
-            "domain:itunes.com",
-            "domain:push.apple.com"
+            "domain:itunes.com"
           ],
           "outboundTag": "direct"
         },
@@ -2904,14 +2896,6 @@
             "2403:300:a42::/48",
             "2403:300:a51::/48"
           ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "domain:push.apple.com"
-          ],
-          "network": "tcp",
           "outboundTag": "direct"
         },
         {
