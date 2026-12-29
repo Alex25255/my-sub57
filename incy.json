@@ -2510,36 +2510,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.91.55.219",
-              "port": 17735,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "ca2521f2-fea5-465d-9a64-5bb56e357889",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "chrome",
-            "publicKey": "1pSvtsWZLD_zpd6z4IfmIEFdf9vhTUfU_2GK9oHeTUc",
-            "shortId": "7e663d46",
-            "spiderX": "/"
-          },
-          "tcpSettings": {}
-        },
-        "tag": "💫 Умная локация от StealthSurf VPN"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "168.113.142.95",
               "port": 13789,
               "users": [
@@ -2564,6 +2534,37 @@
           "tcpSettings": {}
         },
         "tag": "💫 Умная локация (Москва, #1) от StealthSurf VPN",
+        "server_domains": []
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "212.115.55.84",
+              "port": 11511,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "0ec16916-11d6-4048-a5e4-84f3d5821242",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "chrome",
+            "publicKey": "3qP5omZu0sL5f9svqmSoFBE3Zoa1qmVJeg9AVbZnHlo",
+            "shortId": "97ccc9b4",
+            "spiderX": "/"
+          },
+          "tcpSettings": {}
+        },
+        "tag": "💫 Умная локация от StealthSurf VPN",
         "server_domains": []
       },
       {
@@ -2594,7 +2595,7 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-youtube-test-4servers",
+          "tag": "service-youtube-2servers",
           "selector": [
             "💫 Умная локация (Москва, #1) от StealthSurf VPN",
             "💫 Умная локация от StealthSurf VPN"
@@ -2623,7 +2624,7 @@
             "domain:yt3.ggpht.com",
             "domain:yt.be"
           ],
-          "balancerTag": "service-youtube-test-4servers"
+          "balancerTag": "service-youtube-2servers"
         },
         {
           "type": "field",
