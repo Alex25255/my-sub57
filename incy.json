@@ -2510,36 +2510,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "103.112.71.6",
-              "port": 43000,
-              "users": [
-                {
-                  "encryption": "none",
-                  "id": "c71aac46-2b2d-4f16-bb09-a489da21e3d4",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "fingerprint": "chrome",
-            "publicKey": "1Pn3QKg6DG9ayHpl0GkjwiqTKFMhFEmSX36aJjklKGo",
-            "shortId": "8e3395cd",
-            "spiderX": "/"
-          },
-          "tcpSettings": {}
-        },
-        "tag": "🇳🇱 Премиум-конфиг (ранний доступ)"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "45.91.55.219",
               "port": 17735,
               "users": [
@@ -2563,7 +2533,7 @@
           },
           "tcpSettings": {}
         },
-        "tag": "🇩🇪 💫 умная локация германия бывш"
+        "tag": "💫 Умная локация от StealthSurf VPN"
       },
       {
         "protocol": "vless",
@@ -2593,114 +2563,8 @@
           },
           "tcpSettings": {}
         },
-        "tag": "💫 Премиум-конфиг1",
+        "tag": "💫 Умная локация (Москва, #1) от StealthSurf VPN",
         "server_domains": []
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "2ff61516-31a0-4b00-98fc-813e35ced3ce",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "159.194.198.49",
-              "port": 2083,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.samsung.com",
-            "fingerprint": "firefox",
-            "publicKey": "KJL2fedQ-dmULsZ5n27LonqnLjbLtJWqd00uvSyCZFQ",
-            "shortId": "a6376fab"
-          },
-          "tcpSettings": {
-            "header": {
-              "type": "none"
-            }
-          }
-        },
-        "tag": "🇳🇱 Нидерланды"
       },
       {
         "protocol": "freedom",
@@ -2720,9 +2584,8 @@
       "balancers": [
         {
           "selector": [
-            "🇳🇱 Премиум-конфиг (ранний доступ)",
-            "🇩🇪 💫 умная локация германия бывш",
-            "💫 Премиум-конфиг1"
+            "💫 Умная локация (Москва, #1) от StealthSurf VPN",
+            "💫 Умная локация от StealthSurf VPN"
           ],
           "strategy": {
             "type": "random"
@@ -2733,10 +2596,8 @@
         {
           "tag": "service-youtube-test-4servers",
           "selector": [
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇳🇱 NL — South Networks Pro (only Mobile) · [слот 🇺🇸 US — South Networks Pro (only Mobile)]]",
-            "🇳🇱 Нидерланды",
-            "🇳🇱 Премиум-конфиг (ранний доступ)"
+            "💫 Умная локация (Москва, #1) от StealthSurf VPN",
+            "💫 Умная локация от StealthSurf VPN"
           ],
           "strategy": {
             "type": "random"
