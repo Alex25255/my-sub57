@@ -998,7 +998,7 @@
         "tag": "dns-out"
       }
     ],
-    "remarks": "⚡️ Авто LTE 3.0",
+    "remarks": "⚡️ Авто LTE 4.0",
     "routing": {
       "balancers": [
         {
@@ -1676,7 +1676,7 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️ Авто LTE 3.0"
+    "admin_display_name": "⚡️ Авто LTE 4.0"
   },
   {
     "burstObservatory": {
