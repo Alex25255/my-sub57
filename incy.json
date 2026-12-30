@@ -3526,6 +3526,16 @@
     "admin_auto_profile": true
   },
   {
+    "observatory": {
+      "enableConcurrency": true,
+      "probeInterval": "5m",
+      "probeURL": "http://cp.cloudflare.com/generate_204",
+      "subjectSelector": [
+        "🇷🇺 Кастомизируемый белый интернет",
+        "🇷🇺 Белый интернет #5 | Hysteria2",
+        "Нидерланды 🇳🇱"
+      ]
+    },
     "inbounds": [
       {
         "listen": "127.0.0.1",
