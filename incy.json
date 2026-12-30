@@ -4248,6 +4248,71 @@
         "tag": "🇷🇺 Кастомизируемый белый интернет"
       },
       {
+        "tag": "🇷🇺 Белый интернет #5 | Hysteria2",
+        "protocol": "hysteria",
+        "settings": {
+          "address": "217.19.123.68",
+          "port": 3333,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "wl5.white-dns.cloud",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "dea8e42d-8f7a-4210-bda6-d3883336d929"
+          }
+        }
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn.m5services.ws",
+              "port": 443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/nl/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          }
+        },
+        "tag": "Нидерланды 🇳🇱"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -4952,11 +5017,24 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
+          "balancerTag": "reserve-random"
         }
       ],
       "domainStrategy": "AsIs",
-      "balancers": []
+      "balancers": [
+        {
+          "tag": "reserve-random",
+          "selector": [
+            "🇷🇺 Кастомизируемый белый интернет",
+            "🇷🇺 Белый интернет #5 | Hysteria2",
+            "Нидерланды 🇳🇱"
+          ],
+          "strategy": {
+            "type": "random"
+          },
+          "fallbackTag": "block"
+        }
+      ]
     },
     "admin_display_name": "🇷🇺 Обход РЕЗЕРВ LTE"
   }
