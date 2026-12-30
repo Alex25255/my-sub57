@@ -4317,40 +4317,51 @@
     },
     "outbounds": [
       {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-5-13.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-5-13.mirra.now"
-            }
-          }
-        },
+        "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "renderer-stream-5-13.mirra.now",
-              "port": 443,
+              "address": "78.159.246.125",
+              "port": 19232,
               "users": [
                 {
-                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
-                  "alterId": 0,
-                  "security": "auto"
+                  "encryption": "none",
+                  "id": "afb21d5c-f9ea-400c-86d1-4525a430f3f2",
+                  "seed": "97bb513e6f6dc164"
                 }
               ]
             }
           ]
         },
-        "tag": "🇷🇺 Обход РЕЗЕРВ LTE"
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "random",
+            "publicKey": "7sQ5dDzMXeyhMcBTFPAjerof2Mh0itAulyVZnfZCNiI",
+            "serverName": "magic.nodes.stealthsurf.io",
+            "shortId": "41459ef5",
+            "spiderX": "/"
+          },
+          "security": "reality",
+          "sockopt": {
+            "tcpFastOpen": false,
+            "tcpKeepAliveIdle": 30,
+            "tcpKeepAliveInterval": 15,
+            "tcpMptcp": false
+          },
+          "xhttpSettings": {
+            "extra": {
+              "xmux": {
+                "cMaxReuseTimes": "64-128",
+                "maxConcurrency": "8-12"
+              },
+              "xPaddingBytes": "333-1777"
+            },
+            "mode": "auto",
+            "path": "/"
+          }
+        },
+        "tag": "🇷🇺 Кастомизируемый белый интернет"
       },
       {
         "protocol": "freedom",
@@ -4459,7 +4470,7 @@
             "domain:youtubei.googleapis.com",
             "domain:youtube-nocookie.com"
           ],
-          "outboundTag": "🇷🇺 Обход РЕЗЕРВ LTE"
+          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
         },
         {
           "type": "field",
@@ -4475,7 +4486,7 @@
             "domain:telegramusercontent.com",
             "domain:tg.dev"
           ],
-          "outboundTag": "🇷🇺 Обход РЕЗЕРВ LTE"
+          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
         },
         {
           "type": "field",
@@ -4498,7 +4509,7 @@
             "95.161.64.0/20",
             "109.239.140.0/24"
           ],
-          "outboundTag": "🇷🇺 Обход РЕЗЕРВ LTE"
+          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
         },
         {
           "type": "field",
@@ -4555,7 +4566,7 @@
           ],
           "port": "443",
           "network": "tcp",
-          "outboundTag": "🇷🇺 Обход РЕЗЕРВ LTE"
+          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
         },
         {
           "type": "field",
@@ -5198,7 +5209,7 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "outboundTag": "🇷🇺 Обход РЕЗЕРВ LTE"
+          "outboundTag": "🇷🇺 Кастомизируемый белый интернет"
         }
       ],
       "domainStrategy": "AsIs",
