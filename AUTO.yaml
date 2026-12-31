@@ -1,20 +1,5 @@
 [
   {
-    "observatory": {
-      "enableConcurrency": true,
-      "probeInterval": "5m",
-      "probeURL": "http://cp.cloudflare.com/generate_204",
-      "subjectSelector": [
-        "🇳🇱 NL — South Networks Pro (only Mobile)",
-        "🇺🇸 US — South Networks Pro (only Mobile)",
-        "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "Нидерланды 🇳🇱",
-        "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "🇷🇺 RU — South Networks Pro (only Mobile)",
-        "🇷🇺 Белый интернет #5 | Hysteria2",
-        "🇷🇺 Кастомизируемый белый интернет"
-      ]
-    },
     "dns": {
       "servers": [
         {
@@ -23,7 +8,8 @@
           "skipFallback": true,
           "domains": [
             "domain:mirra.now",
-            "domain:mirra.systems"
+            "domain:mirra.systems",
+            "domain:m5services.ws"
           ]
         },
         {
@@ -692,115 +678,6 @@
     },
     "outbounds": [
       {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/pt2ucnshbajq/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇳🇱 NL — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-3-45.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-3-45.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-3-45.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d8e507c7-b5b8-4987-8cc9-4cffc3c4250e",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇺🇸 US — South Networks Pro (only Mobile)"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-2-81.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-2-81.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-2-81.mirra.now"
-            }
-          }
-        },
-        "tag": "🇩🇪 DE — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -810,7 +687,8 @@
               "users": [
                 {
                   "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none"
+                  "encryption": "none",
+                  "flow": ""
                 }
               ]
             }
@@ -838,118 +716,25 @@
               "xPaddingObfsMode": true,
               "xPaddingPlacement": "queryInHeader"
             }
-          }
-        },
-        "tag": "Нидерланды 🇳🇱"
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-1-871.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "538fd150-0d72-4006-bac1-c586709b5788",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-1-871.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
           },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/phrucpqa/socket",
-            "headers": {
-              "Host": "renderer-stream-1-871.mirra.now"
-            }
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
           }
         },
-        "tag": "🇰🇿 KZ — South Networks Pro (only Mobile)",
-        "server_domains": []
-      },
-      {
-        "protocol": "vmess",
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "renderer-stream-5-13.mirra.now",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v1/gpu-stream/socket",
-            "headers": {
-              "Host": "renderer-stream-5-13.mirra.now"
-            }
-          }
-        },
-        "settings": {
-          "vnext": [
-            {
-              "address": "renderer-stream-5-13.mirra.now",
-              "port": 443,
-              "users": [
-                {
-                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "tag": "🇷🇺 RU — South Networks Pro (only Mobile)"
-      },
-      {
-        "tag": "🇷🇺 Белый интернет #5 | Hysteria2",
-        "protocol": "hysteria",
-        "settings": {
-          "address": "217.19.123.68",
-          "port": 3333,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "wl5.white-dns.cloud",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "dea8e42d-8f7a-4210-bda6-d3883336d929"
-          }
-        }
+        "tag": "rocket · 🇳🇱 Нидерланды"
       },
       {
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "78.159.246.125",
-              "port": 19232,
+              "address": "cdn.m5services.ws",
+              "port": 443,
               "users": [
                 {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
                   "encryption": "none",
-                  "id": "afb21d5c-f9ea-400c-86d1-4525a430f3f2",
-                  "seed": "97bb513e6f6dc164"
+                  "flow": ""
                 }
               ]
             }
@@ -957,33 +742,216 @@
         },
         "streamSettings": {
           "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "random",
-            "publicKey": "7sQ5dDzMXeyhMcBTFPAjerof2Mh0itAulyVZnfZCNiI",
-            "serverName": "magic.nodes.stealthsurf.io",
-            "shortId": "41459ef5",
-            "spiderX": "/"
-          },
-          "security": "reality",
-          "sockopt": {
-            "tcpFastOpen": false,
-            "tcpKeepAliveIdle": 30,
-            "tcpKeepAliveInterval": 15,
-            "tcpMptcp": false
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           },
           "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/bg/",
+            "mode": "packet-up",
             "extra": {
-              "xmux": {
-                "cMaxReuseTimes": "64-128",
-                "maxConcurrency": "8-12"
-              },
-              "xPaddingBytes": "333-1777"
-            },
-            "mode": "auto",
-            "path": "/"
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          },
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
           }
         },
-        "tag": "🇷🇺 Кастомизируемый белый интернет"
+        "tag": "rocket · 🇧🇬 Болгария"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn.m5services.ws",
+              "port": 443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": ""
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/us/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          },
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
+          }
+        },
+        "tag": "rocket · 🇺🇸 США"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn.m5services.ws",
+              "port": 443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": ""
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/it/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          },
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
+          }
+        },
+        "tag": "rocket · 🇮🇹 Италия"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn.m5services.ws",
+              "port": 443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": ""
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/md/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          },
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
+          }
+        },
+        "tag": "rocket · 🇲🇩 Молдова"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn.m5services.ws",
+              "port": 443,
+              "users": [
+                {
+                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
+                  "encryption": "none",
+                  "flow": ""
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "cdn.m5services.ws",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "cdn.m5services.ws",
+            "path": "/collect/v2/e/de/",
+            "mode": "packet-up",
+            "extra": {
+              "xPaddingHeader": "X-Cache",
+              "xPaddingKey": "_dc",
+              "xPaddingMethod": "tokenish",
+              "xPaddingObfsMode": true,
+              "xPaddingPlacement": "queryInHeader"
+            }
+          },
+          "sockopt": {
+            "domainStrategy": "UseIPv4"
+          }
+        },
+        "tag": "rocket · 🇩🇪 Германия"
       },
       {
         "protocol": "freedom",
@@ -998,20 +966,18 @@
         "tag": "dns-out"
       }
     ],
-    "remarks": "⚡️ Авто LTE 4.0",
+    "remarks": "⚡️ Авто LTE 5.0",
     "routing": {
       "balancers": [
         {
           "tag": "auto-all-servers",
           "selector": [
-            "🇳🇱 NL — South Networks Pro (only Mobile)",
-            "🇺🇸 US — South Networks Pro (only Mobile)",
-            "🇩🇪 DE — South Networks Pro (only Mobile)",
-            "Нидерланды 🇳🇱",
-            "🇰🇿 KZ — South Networks Pro (only Mobile)",
-            "🇷🇺 RU — South Networks Pro (only Mobile)",
-            "🇷🇺 Белый интернет #5 | Hysteria2",
-            "🇷🇺 Кастомизируемый белый интернет"
+            "rocket · 🇳🇱 Нидерланды",
+            "rocket · 🇧🇬 Болгария",
+            "rocket · 🇺🇸 США",
+            "rocket · 🇮🇹 Италия",
+            "rocket · 🇲🇩 Молдова",
+            "rocket · 🇩🇪 Германия"
           ],
           "strategy": {
             "type": "leastPing"
@@ -1676,7 +1642,20 @@
       ],
       "domainStrategy": "IPOnDemand"
     },
-    "admin_display_name": "⚡️ Авто LTE 4.0"
+    "admin_display_name": "⚡️ Авто LTE 5.0",
+    "observatory": {
+      "enableConcurrency": true,
+      "probeInterval": "5m",
+      "probeURL": "http://cp.cloudflare.com/generate_204",
+      "subjectSelector": [
+        "rocket · 🇳🇱 Нидерланды",
+        "rocket · 🇧🇬 Болгария",
+        "rocket · 🇺🇸 США",
+        "rocket · 🇮🇹 Италия",
+        "rocket · 🇲🇩 Молдова",
+        "rocket · 🇩🇪 Германия"
+      ]
+    }
   },
   {
     "burstObservatory": {
