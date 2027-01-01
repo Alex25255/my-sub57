@@ -3619,7 +3619,7 @@
       "subjectSelector": [
         "🇷🇺 Кастомизируемый белый интернет",
         "🇷🇺 Белый интернет #5 | Hysteria2",
-        "Нидерланды 🇳🇱"
+        "🇷🇺 RU — South Networks Pro (Mobile)"
       ]
     },
     "inbounds": [
@@ -4367,16 +4367,17 @@
         }
       },
       {
-        "protocol": "vless",
+        "protocol": "vmess",
         "settings": {
           "vnext": [
             {
-              "address": "cdn.m5services.ws",
+              "address": "edge.voxa-3d.ru",
               "port": 443,
               "users": [
                 {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none"
+                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
+                  "alterId": 0,
+                  "security": "auto"
                 }
               ]
             }
@@ -4386,27 +4387,19 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "cdn.m5services.ws",
+            "serverName": "edge.voxa-3d.ru",
             "fingerprint": "firefox",
             "alpn": [
-              "h2",
-              "http/1.1"
+              "h2"
             ]
           },
           "xhttpSettings": {
-            "host": "cdn.m5services.ws",
-            "path": "/collect/v2/e/nl/",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingHeader": "X-Cache",
-              "xPaddingKey": "_dc",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader"
-            }
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/mdwecpseja/layers",
+            "mode": "auto"
           }
         },
-        "tag": "Нидерланды 🇳🇱"
+        "tag": "🇷🇺 RU — South Networks Pro (Mobile)"
       },
       {
         "protocol": "freedom",
@@ -5123,10 +5116,10 @@
           "selector": [
             "🇷🇺 Кастомизируемый белый интернет",
             "🇷🇺 Белый интернет #5 | Hysteria2",
-            "Нидерланды 🇳🇱"
+            "🇷🇺 RU — South Networks Pro (Mobile)"
           ],
           "strategy": {
-            "type": "random"
+            "type": "leastPing"
           },
           "fallbackTag": "block"
         }
