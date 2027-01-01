@@ -9,10 +9,14 @@
         "🇷🇺 Белый интернет #5 | Hysteria2",
         "🇷🇺 Кастомизируемый белый интернет",
         "rocket · 🇧🇬 Болгария",
-        "rocket · 🇺🇸 США",
         "rocket · 🇮🇹 Италия",
         "rocket · 🇲🇩 Молдова",
-        "rocket · 🇩🇪 Германия"
+        "rocket · 🇩🇪 Германия",
+        "🇷🇺 RU — South Networks Pro (Mobile)",
+        "🇳🇱 NL — South Networks Pro (Mobile)",
+        "🇩🇪 DE — South Networks Pro (Mobile)",
+        "🇩🇪 DE — South Networks Pro (Mobile) #2",
+        "🇰🇿 KZ — South Networks Pro (Mobile)"
       ]
     },
     "dns": {
@@ -884,52 +888,6 @@
           },
           "xhttpSettings": {
             "host": "cdn.m5services.ws",
-            "path": "/collect/v2/e/us/",
-            "mode": "packet-up",
-            "extra": {
-              "xPaddingHeader": "X-Cache",
-              "xPaddingKey": "_dc",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader"
-            }
-          },
-          "sockopt": {
-            "domainStrategy": "UseIPv4"
-          }
-        },
-        "tag": "rocket · 🇺🇸 США"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "cdn.m5services.ws",
-              "port": 443,
-              "users": [
-                {
-                  "id": "cb32c26d-de89-4d39-852f-697e106af541",
-                  "encryption": "none",
-                  "flow": ""
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "cdn.m5services.ws",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
-          },
-          "xhttpSettings": {
-            "host": "cdn.m5services.ws",
             "path": "/collect/v2/e/it/",
             "mode": "packet-up",
             "extra": {
@@ -1039,6 +997,181 @@
         "tag": "rocket · 🇩🇪 Германия"
       },
       {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "edge.voxa-3d.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f1eb3949-dca4-49ea-b125-a0947e6b6ff5",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "edge.voxa-3d.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/mdwecpseja/layers",
+            "mode": "auto"
+          }
+        },
+        "tag": "🇷🇺 RU — South Networks Pro (Mobile)"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "edge.voxa-3d.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "89432e7b-13bc-464b-bc6b-d52c34f15b03",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "edge.voxa-3d.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/pt2ucnshbajq/layers",
+            "mode": "auto"
+          }
+        },
+        "tag": "🇳🇱 NL — South Networks Pro (Mobile)"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "edge.voxa-3d.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "d96c6d52-7737-477c-aa23-bb4c669f44cb",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "edge.voxa-3d.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/o36ecn2gja/layers",
+            "mode": "auto"
+          }
+        },
+        "tag": "🇩🇪 DE — South Networks Pro (Mobile)"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "edge.voxa-3d.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "9ea0c421-05a9-4546-979f-c35a95ada72e",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "edge.voxa-3d.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/o36ecn2fja/layers",
+            "mode": "auto"
+          }
+        },
+        "tag": "🇩🇪 DE — South Networks Pro (Mobile) #2"
+      },
+      {
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "edge.voxa-3d.ru",
+              "port": 443,
+              "users": [
+                {
+                  "id": "538fd150-0d72-4006-bac1-c586709b5788",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "edge.voxa-3d.ru",
+            "fingerprint": "firefox",
+            "alpn": [
+              "h2"
+            ]
+          },
+          "xhttpSettings": {
+            "host": "edge.voxa-3d.ru",
+            "path": "/api/v1/workbench/phrucpqa/layers",
+            "mode": "auto"
+          }
+        },
+        "tag": "🇰🇿 KZ — South Networks Pro (Mobile)"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -1061,13 +1194,17 @@
             "🇷🇺 Белый интернет #5 | Hysteria2",
             "🇷🇺 Кастомизируемый белый интернет",
             "rocket · 🇧🇬 Болгария",
-            "rocket · 🇺🇸 США",
             "rocket · 🇮🇹 Италия",
             "rocket · 🇲🇩 Молдова",
-            "rocket · 🇩🇪 Германия"
+            "rocket · 🇩🇪 Германия",
+            "🇷🇺 RU — South Networks Pro (Mobile)",
+            "🇳🇱 NL — South Networks Pro (Mobile)",
+            "🇩🇪 DE — South Networks Pro (Mobile)",
+            "🇩🇪 DE — South Networks Pro (Mobile) #2",
+            "🇰🇿 KZ — South Networks Pro (Mobile)"
           ],
           "strategy": {
-            "type": "leastPing"
+            "type": "random"
           },
           "fallbackTag": "block"
         }
