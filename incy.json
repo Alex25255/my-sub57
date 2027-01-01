@@ -2505,6 +2505,37 @@
         "server_domains": []
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "103.139.48.211",
+              "port": 64249,
+              "users": [
+                {
+                  "encryption": "none",
+                  "id": "1808572a-1655-46db-8b27-19282080c91f",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "fingerprint": "chrome",
+            "publicKey": "cYEewkoqiRBWiIustC14G8klYMiLuOxi3rhcUPNVDQk",
+            "shortId": "d7be420c",
+            "spiderX": "/"
+          },
+          "tcpSettings": {}
+        },
+        "tag": "🇳🇱 Нидерланды от StealthSurf VPN",
+        "server_domains": []
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -2523,7 +2554,8 @@
         {
           "selector": [
             "💫 Умная локация (Москва, #1) от StealthSurf VPN",
-            "💫 Умная локация от StealthSurf VPN"
+            "💫 Умная локация от StealthSurf VPN",
+            "🇳🇱 Нидерланды от StealthSurf VPN"
           ],
           "strategy": {
             "type": "random"
@@ -2532,10 +2564,11 @@
           "fallbackTag": "block"
         },
         {
-          "tag": "service-youtube-2servers",
+          "tag": "service-youtube-3servers",
           "selector": [
             "💫 Умная локация (Москва, #1) от StealthSurf VPN",
-            "💫 Умная локация от StealthSurf VPN"
+            "💫 Умная локация от StealthSurf VPN",
+            "🇳🇱 Нидерланды от StealthSurf VPN"
           ],
           "strategy": {
             "type": "random"
@@ -2561,7 +2594,7 @@
             "domain:yt3.ggpht.com",
             "domain:yt.be"
           ],
-          "balancerTag": "service-youtube-2servers"
+          "balancerTag": "service-youtube-3servers"
         },
         {
           "type": "field",
