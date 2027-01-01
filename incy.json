@@ -15,8 +15,7 @@
         "🇷🇺 RU — South Networks Pro (Mobile)",
         "🇳🇱 NL — South Networks Pro (Mobile)",
         "🇩🇪 DE — South Networks Pro (Mobile)",
-        "🇩🇪 DE — South Networks Pro (Mobile) #2",
-        "🇰🇿 KZ — South Networks Pro (Mobile)"
+        "🇩🇪 DE — South Networks Pro (Mobile) #2"
       ]
     },
     "dns": {
@@ -1137,41 +1136,6 @@
         "tag": "🇩🇪 DE — South Networks Pro (Mobile) #2"
       },
       {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "edge.voxa-3d.ru",
-              "port": 443,
-              "users": [
-                {
-                  "id": "538fd150-0d72-4006-bac1-c586709b5788",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "edge.voxa-3d.ru",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "xhttpSettings": {
-            "host": "edge.voxa-3d.ru",
-            "path": "/api/v1/workbench/phrucpqa/layers",
-            "mode": "auto"
-          }
-        },
-        "tag": "🇰🇿 KZ — South Networks Pro (Mobile)"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -1200,8 +1164,7 @@
             "🇷🇺 RU — South Networks Pro (Mobile)",
             "🇳🇱 NL — South Networks Pro (Mobile)",
             "🇩🇪 DE — South Networks Pro (Mobile)",
-            "🇩🇪 DE — South Networks Pro (Mobile) #2",
-            "🇰🇿 KZ — South Networks Pro (Mobile)"
+            "🇩🇪 DE — South Networks Pro (Mobile) #2"
           ],
           "strategy": {
             "type": "random"
